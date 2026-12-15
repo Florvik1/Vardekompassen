@@ -1,0 +1,43 @@
+name: Uppdatera marknadsdata
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '*/5 7-17 * * 1-5'
+permissions:
+  contents: write
+concurrency:
+  group: market-data
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Hämta data
+        env:
+          MARKET_FEED_URL: ${{ secrets.MARKET_FEED_URL }}
+          MARKET_FEED_TOKEN: ${{ secrets.MARKET_FEED_TOKEN }}
+          ALLOW_PUBLICATION: ${{ vars.ALLOW_PUBLICATION }}
+        run: python3 scripts/update.py
+      - name: Spara data
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add market.json
+          git diff --cached --quiet || (git commit -m 'Uppdatera marknadsdata' && git push)
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+  deploy:
+    needs: update
+    permissions:
+      pages: write
+      id-token: write
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publicera
+        id: deployment
+        uses: actions/deploy-pages@v4
