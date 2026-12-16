@@ -1,5 +1,1601 @@
 {
-  "checked_at": "2026-12-16T17:55:33.951792+00:00",
+  "checked_at": "2026-12-16T20:44:36.618224+00:00",
   "quotes": {},
-  "status": "Ingen godkänd datakälla konfigurerad."
+  "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
+  "news": [
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF to acquire Dynamox; accelerating growth in services and AI-driven predictive maintenance",
+      "url": "https://news.cision.com/skf/r/skf-to-acquire-dynamox--accelerating-growth-in-services-and-ai-driven-predictive-maintenance,c4437632",
+      "date": "2026-12-16T15:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF divests Automotive Seals business as part of the industrial focus",
+      "url": "https://news.cision.com/skf/r/skf-divests-automotive-seals-business-as-part-of-the-industrial-focus,c4436929",
+      "date": "2026-12-15T12:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB investerar 200 miljoner dollar i europeisk produktion för att stödja datacenter och elektrifiering av industrin",
+      "url": "https://news.cision.com/se/abb/r/abb-investerar-200-miljoner-dollar-i-europeisk-produktion-for-att-stodja-datacenter-och-elektrifieri,c4436665",
+      "date": "2026-12-15T06:06:18+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 50, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-50--2026,c4436396",
+      "date": "2026-12-14T08:00:04+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Cyber security incident remediation actions have been activated",
+      "url": "https://news.cision.com/atlas-copco/r/cyber-security-incident-remediation-actions-have-been-activated,c4436325",
+      "date": "2026-12-14T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balder välkomnar IKEA och nya varuhusformatet till Ingelsta handelsområde i Norrköping",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balder-valkomnar-ikea-och-nya-varuhusformatet-till-ingelsta-handelsomrade-i-norrkoping,c4431826",
+      "date": "2026-12-11T09:11:51+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB-system ska stödja TTI Algeciras terminalexpansion",
+      "url": "https://news.cision.com/se/abb/r/abb-system-ska-stodja-tti-algeciras-terminalexpansion,c4435511",
+      "date": "2026-12-10T15:04:52+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "South Korean vacuum valve company has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/south-korean-vacuum-valve-company-has-become-part-of-atlas-copco-group,c4434467",
+      "date": "2026-12-09T07:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY’s Capital Markets Day on 9 November 2027 – save the date!",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-s-capital-markets-day-on-9-november-2027---save-the-date-,c4433631",
+      "date": "2026-12-08T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 49, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-49--2026,c4433573",
+      "date": "2026-12-07T08:11:31+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "Rotterdam World Gateway väljer ABB till moderniseringsprojekt av kranar",
+      "url": "https://news.cision.com/se/abb/r/rotterdam-world-gateway-valjer-abb-till-moderniseringsprojekt-av-kranar,c4432215",
+      "date": "2026-12-02T13:19:48+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF receives CDP ‘A’ rating for fourth consecutive year",
+      "url": "https://news.cision.com/skf/r/skf-receives-cdp--a--rating-for-fourth-consecutive-year,c4432006",
+      "date": "2026-12-02T12:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Essity receives prestigious recognition for responsible fiber sourcing",
+      "url": "https://news.cision.com/essity/r/essity-receives-prestigious-recognition-for-responsible-fiber-sourcing,c4432122",
+      "date": "2026-12-02T11:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Rocky Mountain Hardware in the US",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-rocky-mountain-hardware-in-the-us,c4431812",
+      "date": "2026-12-02T07:05:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY´s acquisition of Gunnebo Entrance Control completed",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-s-acquisition-of-gunnebo-entrance-control-completed,c4431765",
+      "date": "2026-12-02T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Trading in SKF Vertevo’s shares commences today on Nasdaq Stockholm",
+      "url": "https://news.cision.com/skf/r/trading-in-skf-vertevo-s-shares-commences-today-on-nasdaq-stockholm,c4431248",
+      "date": "2026-12-01T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "New number of votes in AB Volvo",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/nov/new-number-of-votes-in-ab-volvo.html",
+      "date": "2026-11-30T12:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 48, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-48--2026,c4430869",
+      "date": "2026-11-30T09:24:39+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Conversion of shares",
+      "url": "https://news.cision.com/essity/r/conversion-of-shares,c4429842",
+      "date": "2026-11-30T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Warner Music Group etablerar sig i A House – hyr 2 400 kvm av Balder",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/warner-music-group-etablerar-sig-i-a-house---hyr-2-400-kvm-av-balder,c4429632",
+      "date": "2026-11-27T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB lanserar intelligent motor för smartare industridrift",
+      "url": "https://news.cision.com/se/abb/r/abb-lanserar-intelligent-motor-for-smartare-industridrift,c4428646",
+      "date": "2026-11-24T13:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB skalar upp industriell AI med världens första motor med inbyggd intelligens",
+      "url": "https://news.cision.com/se/abb/r/abb-skalar-upp-industriell-ai-med-varldens-forsta-motor-med-inbyggd-intelligens,c4428309",
+      "date": "2026-11-24T08:03:47+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB blir officiell partner till Skid-VM i Falun 2027",
+      "url": "https://news.cision.com/se/abb/r/abb-blir-officiell-partner-till-skid-vm-i-falun-2027,c4428024",
+      "date": "2026-11-23T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 47, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-47--2026,c4427981",
+      "date": "2026-11-23T08:33:03+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "South Korean vacuum valve company to become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/south-korean-vacuum-valve-company-to-become-part-of-atlas-copco-group,c4427851",
+      "date": "2026-11-23T07:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB förvärvar Ziehl-Abegg och breddar erbjudandet inom HVAC och industriella kylapplikationer",
+      "url": "https://news.cision.com/se/abb/r/abb-forvarvar-ziehl-abegg-och-breddar-erbjudandet-inom-hvac-och-industriella-kylapplikationer,c4427934",
+      "date": "2026-11-23T06:02:55+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "US based fluid handling distributor has been divested",
+      "url": "https://news.cision.com/atlas-copco/r/us-based-fluid-handling-distributor-has-been-divested,c4425776",
+      "date": "2026-11-18T07:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF Vertevo Capital Markets Day: Unleashing growth, efficiency and speed",
+      "url": "https://news.cision.com/skf/r/skf-vertevo-capital-markets-day--unleashing-growth--efficiency-and-speed,c4425157",
+      "date": "2026-11-17T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 46, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-46--2026,c4424857",
+      "date": "2026-11-16T08:02:50+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF and Baowu signs MOU to advance innovation and sustainable industrial transformation",
+      "url": "https://news.cision.com/skf/r/skf-and-baowu-signs-mou-to-advance-innovation-and-sustainable-industrial-transformation,c4424726",
+      "date": "2026-11-16T08:01:31+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Essity invests in increased production capacity for Tork in Lilla Edet",
+      "url": "https://news.cision.com/essity/r/essity-invests-in-increased-production-capacity-for-tork-in-lilla-edet,c4423825",
+      "date": "2026-11-13T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Rometal in Brazil",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-rometal-in-brazil,c4423509",
+      "date": "2026-11-12T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Record date for distribution of SKF Vertevo and publication of listing prospectus",
+      "url": "https://news.cision.com/skf/r/record-date-for-distribution-of-skf-vertevo-and-publication-of-listing-prospectus,c4422454",
+      "date": "2026-11-10T12:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 45, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-45--2026,c4421788",
+      "date": "2026-11-09T09:03:16+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "From energy efficiency to circularity: SKF brings industrial solutions to COP31",
+      "url": "https://news.cision.com/skf/r/from-energy-efficiency-to-circularity--skf-brings-industrial-solutions-to-cop31,c4420127",
+      "date": "2026-11-05T12:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Jollyroom, Loco Chicken och Taco Bell öppnar i Heron City",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/jollyroom--loco-chicken-och-taco-bell-oppnar-i-heron-city,c4420670",
+      "date": "2026-11-05T10:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor hosts Capital Markets Update today",
+      "url": "https://news.cision.com/investor/r/investor-hosts-capital-markets-update-today,c4419620",
+      "date": "2026-11-04T07:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "New leaders appointed for Mölnlycke Health Care",
+      "url": "https://news.cision.com/investor/r/new-leaders-appointed-for-molnlycke-health-care,c4419460",
+      "date": "2026-11-03T14:20:55+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF Vertevo accelerates into its next chapter with new brand and digital presence",
+      "url": "https://news.cision.com/skf/r/skf-vertevo-accelerates-into-its-next-chapter-with-new-brand-and-digital-presence,c4418899",
+      "date": "2026-11-03T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Compressed air distributor in central Portugal has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/compressed-air-distributor-in-central-portugal-has-become-part-of-atlas-copco-group,c4418799",
+      "date": "2026-11-03T07:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 44, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-44--2026,c4418404",
+      "date": "2026-11-02T09:29:26+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Morten Henneveld appointed interim CEO of Atlas Antibodies",
+      "url": "https://news.cision.com/investor/r/morten-henneveld-appointed-interim-ceo-of-atlas-antibodies,c4418862",
+      "date": "2026-11-02T07:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "New number of votes in AB Volvo",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/new-number-of-votes-in-ab-volvo.html",
+      "date": "2026-10-30T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Conversion of shares",
+      "url": "https://news.cision.com/essity/r/conversion-of-shares,c4414015",
+      "date": "2026-10-30T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Announcement of change in the total number of votes in AB SKF",
+      "url": "https://news.cision.com/skf/r/announcement-of-change-in-the-total-number-of-votes-in-ab-skf,c4416484",
+      "date": "2026-10-30T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Essity awarded EcoVadis Platinum medal",
+      "url": "https://news.cision.com/essity/r/essity-awarded-ecovadis-platinum-medal,c4415427",
+      "date": "2026-10-28T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Quarterly Report Q3 2026",
+      "url": "https://news.cision.com/assa-abloy/r/quarterly-report-q3-2026,c4415570",
+      "date": "2026-10-27T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 43, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-43--2026,c4415071",
+      "date": "2026-10-26T08:36:36+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balder lanserar egen bostadskö – 25 000 har redan anmält intresse",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balder-lanserar-egen-bostadsko---25-000-har-redan-anmalt-intresse,c4414589",
+      "date": "2026-10-26T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Fastighets AB Balders (publ) delårsrapport januari-september 2026",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/fastighets-ab-balders--publ--delarsrapport-januari-september-2026,c4414151",
+      "date": "2026-10-23T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB Interim Report Q3 2026 | January–September",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-interim-report-q3-2026---january-september,c4414086",
+      "date": "2026-10-23T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Volvo Group – the third quarter 2026",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-group--the-third-quarter-2026.html",
+      "date": "2026-10-23T05:23:36+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "President and CEO comments on Q3 report",
+      "url": "https://news.cision.com/atlas-copco/r/president-and-ceo-comments-on-q3-report,c4413770",
+      "date": "2026-10-22T10:02:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Third-quarter report 2026",
+      "url": "https://news.cision.com/atlas-copco/r/third-quarter-report-2026,c4413757",
+      "date": "2026-10-22T10:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Interim Report Quarter 3, 2026",
+      "url": "https://news.cision.com/essity/r/interim-report-quarter-3--2026,c4413429",
+      "date": "2026-10-22T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF strengthens industry engagement through joining industrial alliance Nordic Compass",
+      "url": "https://news.cision.com/skf/r/skf-strengthens-industry-engagement-through-joining-industrial-alliance-nordic-compass,c4413567",
+      "date": "2026-10-22T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balders valberedning inför årsstämman 2027",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balders-valberedning-infor-arsstamman-2027,c4412646",
+      "date": "2026-10-21T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF Q3 2026: Improved margin and selectively higher demand",
+      "url": "https://news.cision.com/skf/r/skf-q3-2026--improved-margin-and-selectively-higher-demand,c4412564",
+      "date": "2026-10-21T05:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s Interim Report January – September 2026",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-january---september-2026,c4412599",
+      "date": "2026-10-21T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Nomination Committee for ASSA ABLOY AB’s Annual General Meeting 2027",
+      "url": "https://news.cision.com/assa-abloy/r/nomination-committee-for-assa-abloy-ab-s-annual-general-meeting-2027,c4412307",
+      "date": "2026-10-20T14:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Mikael Andersson appointed President of the Power Technique business area",
+      "url": "https://news.cision.com/atlas-copco/r/mikael-andersson-appointed-president-of-the-power-technique-business-area,c4412118",
+      "date": "2026-10-20T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "Resultat tredje kvartalet 2026",
+      "url": "https://news.cision.com/se/abb/r/resultat-tredje-kvartalet-2026,c4411979",
+      "date": "2026-10-20T04:52:06+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB:s joint venture med Mitsubishi Electric stärker positionen på marknaderna i Asien-Stillahavsregionen",
+      "url": "https://news.cision.com/se/abb/r/abb-s-joint-venture-med-mitsubishi-electric-starker-positionen-pa-marknaderna-i-asien-stillahavsregi,c4411693",
+      "date": "2026-10-20T04:47:37+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF accelerates hybrid bearing leadership with new Ceramic Process Laboratory",
+      "url": "https://news.cision.com/skf/r/skf-accelerates-hybrid-bearing-leadership-with-new-ceramic-process-laboratory,c4411601",
+      "date": "2026-10-19T09:50:37+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Volvo Group establishes dedicated entity to capture the growing demand in mining",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-group-establishes-dedicated-entity-to-capture-the-growing-demand-in-mining.html",
+      "date": "2026-10-19T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 42, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-42--2026,c4411416",
+      "date": "2026-10-19T07:14:55+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s interim report for January – September 2026 will be presented Wednesday 21 October",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-for-january---september-2026-will-be-presented-wednesday-21-october,c4402833",
+      "date": "2026-10-19T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY sells PKI business unit to Vista Equity Partners",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-sells-pki-business-unit-to-vista-equity-partners,c4410007",
+      "date": "2026-10-16T16:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor acquires shares in EQT from Wallenberg Investments",
+      "url": "https://news.cision.com/investor/r/investor-acquires-shares-in-eqt-from-wallenberg-investments,c4409702",
+      "date": "2026-10-16T06:19:58+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Interim Management Statement January-September 2026",
+      "url": "https://news.cision.com/investor/r/interim-management-statement-january-september-2026,c4418864",
+      "date": "2026-10-16T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB to publish the Interim Report July-September 2026 on October 23, 2026",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-to-publish-the-interim-report-july-september-2026-on-october-23--2026,c4408168",
+      "date": "2026-10-14T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Inbjudan till presentation av Balders delårsrapport januari-september 2026",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/inbjudan-till-presentation-av-balders-delarsrapport-januari-september-2026,c4407693",
+      "date": "2026-10-13T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 41, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-41--2026,c4407336",
+      "date": "2026-10-12T07:57:52+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "The safest commercial bank in the world is Swedish",
+      "url": "https://news.cision.com/handelsbanken/r/the-safest-commercial-bank-in-the-world-is-swedish,c4406771",
+      "date": "2026-10-09T12:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Invitation to press and analyst conference in Stockholm",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/invitation-to-press-and-analyst-conference-in-stockholm.html",
+      "date": "2026-10-09T09:25:56+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF to publish Q3 report on 21 October",
+      "url": "https://news.cision.com/skf/r/skf-to-publish-q3-report-on-21-october,c4406145",
+      "date": "2026-10-08T11:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Q3 report 2026 and invitation to the conference call October 22",
+      "url": "https://news.cision.com/atlas-copco/r/q3-report-2026-and-invitation-to-the-conference-call-october-22,c4405548",
+      "date": "2026-10-08T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF to showcase new technologies for energy-efficient and reliable cooling at Chillventa 2026",
+      "url": "https://news.cision.com/skf/r/skf-to-showcase-new-technologies-for-energy-efficient-and-reliable-cooling-at-chillventa-2026,c4405233",
+      "date": "2026-10-07T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s interim report for January – September 2026 will be presented Wednesday 21 October",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-for-january---september-2026-will-be-presented-wednesday-21-october,c4402719",
+      "date": "2026-10-07T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Volvo and Waabi kick off customer operations in Texas, starting with Warp[TM]",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/oct/volvo-and-waabi-kick-off-customer-operations-in-texas--starting-with-warp-tm-.html",
+      "date": "2026-10-05T14:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 40, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-40--2026,c4404415",
+      "date": "2026-10-05T07:30:32+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Invitation to the presentation of ASSA ABLOY’s Q3 report on 27 October at 9:00 a.m. (CET)",
+      "url": "https://news.cision.com/assa-abloy/r/invitation-to-the-presentation-of-assa-abloy-s-q3-report-on-27-october-at-9-00-a-m---cet-,c4403963",
+      "date": "2026-10-05T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Chinese heating and cooling equipment manufacturer has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/chinese-heating-and-cooling-equipment-manufacturer-has-become-part-of-atlas-copco-group,c4403621",
+      "date": "2026-10-02T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Invitation to Investor’s Q3 2026 webcast",
+      "url": "https://news.cision.com/investor/r/invitation-to-investor-s-q3-2026-webcast,c4418866",
+      "date": "2026-10-02T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF Vertevo Capital Markets Day to be held on 17 November 2026",
+      "url": "https://news.cision.com/skf/r/skf-vertevo-capital-markets-day-to-be-held-on-17-november-2026,c4403176",
+      "date": "2026-10-01T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Extraordinary General Meeting of AB SKF resolved on distribution of the shares in SKF Vertevo AB",
+      "url": "https://news.cision.com/skf/r/extraordinary-general-meeting-of-ab-skf-resolved-on-distribution-of-the-shares-in-skf-vertevo-ab,c4403023",
+      "date": "2026-10-01T10:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken adds to its Executive Team",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-adds-to-its-executive-team,c4402896",
+      "date": "2026-10-01T04:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Conversion of shares",
+      "url": "https://news.cision.com/essity/r/conversion-of-shares,c4399705",
+      "date": "2026-09-30T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Greta Garbo is back – starring in SKF’s initiative to overcome friction",
+      "url": "https://news.cision.com/skf/r/greta-garbo-is-back---starring-in-skf-s-initiative-to-overcome-friction,c4402021",
+      "date": "2026-09-30T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Announcement of change in the total number of votes in AB SKF",
+      "url": "https://news.cision.com/skf/r/announcement-of-change-in-the-total-number-of-votes-in-ab-skf,c4402159",
+      "date": "2026-09-30T04:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 39, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-39--2026,c4401354",
+      "date": "2026-09-28T07:24:02+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Nomination Committee appointed for the Annual General Meeting 2027",
+      "url": "https://news.cision.com/essity/r/nomination-committee-appointed-for-the-annual-general-meeting-2027,c4399667",
+      "date": "2026-09-23T12:50:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "The science that brought green back to China’s Loess Plateau awarded the 2026 Volvo Environment Prize",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/sep/the-science-that-brought-green-back-to-chinas-loess-plateau-awarded-the-2026-volvo-environment-prize.html",
+      "date": "2026-09-23T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Invitation to presentation of Essity’s interim report for quarter 3, 2026",
+      "url": "https://news.cision.com/essity/r/invitation-to-presentation-of-essity-s-interim-report-for-quarter-3--2026,c4397477",
+      "date": "2026-09-22T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB lanserar ny likströmsportfölj för AI-datacenter",
+      "url": "https://news.cision.com/se/abb/r/abb-lanserar-ny-likstromsportfolj-for-ai-datacenter,c4399081",
+      "date": "2026-09-21T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 38, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-38--2026,c4398508",
+      "date": "2026-09-21T07:58:25+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF launches Progressive Lubrication Pump PLP to increase uptime and reduce maintenance costs",
+      "url": "https://news.cision.com/skf/r/skf-launches-progressive-lubrication-pump-plp-to-increase-uptime-and-reduce-maintenance-costs,c4398065",
+      "date": "2026-09-21T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Essity’s CFO to retire during 2027",
+      "url": "https://news.cision.com/essity/r/essity-s-cfo-to-retire-during-2027,c4398046",
+      "date": "2026-09-21T05:55:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB lanserar dammövervakningslösning för farliga miljöer och utökar därmed sitt utbud av mätutrustning för industriella utsläpp",
+      "url": "https://news.cision.com/se/abb/r/abb-lanserar-dammovervakningslosning-for-farliga-miljoer-och-utokar-darmed-sitt-utbud-av-matutrustni,c4396713",
+      "date": "2026-09-17T08:30:42+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Patricia Industries supports Mölnlycke’s intended separation into two companies",
+      "url": "https://news.cision.com/investor/r/patricia-industries-supports-molnlycke-s-intended-separation-into-two-companies,c4402900",
+      "date": "2026-09-16T12:01:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Financial reporting days for Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/financial-reporting-days-for-atlas-copco-group,c4396447",
+      "date": "2026-09-16T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires PACLOCK in the US",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-paclock-in-the-us,c4396577",
+      "date": "2026-09-16T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Industry leaders scale full value chain for hydrogen mobility across Europe",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/sep/industry-leaders-scale-full-value-chain-for-hydrogen-mobility-across-europe.html",
+      "date": "2026-09-15T09:12:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Nomination Committee for the Annual General Meeting 2027",
+      "url": "https://news.cision.com/atlas-copco/r/nomination-committee-for-the-annual-general-meeting-2027,c4395830",
+      "date": "2026-09-15T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 37, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-37--2026,c4395384",
+      "date": "2026-09-14T08:23:37+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor AB’s Nomination Committee for the 2027 Annual General Meeting",
+      "url": "https://news.cision.com/investor/r/investor-ab-s-nomination-committee-for-the-2027-annual-general-meeting,c4394509",
+      "date": "2026-09-11T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Nomination Committee of AB SKF for the Annual General Meeting 2027",
+      "url": "https://news.cision.com/skf/r/nomination-committee-of-ab-skf-for-the-annual-general-meeting-2027,c4408708",
+      "date": "2026-09-10T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Volvo Group announces energy park initiative as next step in Mariestad",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/sep/volvo-group-announces-energy-park-initiative-as-next-step-in-mariestad.html",
+      "date": "2026-09-10T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Nu börjar Balders Kv. Garbo växa fram i Sundbyberg",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/nu-borjar-balders-kv--garbo-vaxa-fram-i-sundbyberg,c4393851",
+      "date": "2026-09-09T12:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "Ny rapport från ABB och BCG lyfter fram likströmsteknikens växande roll i framtidens elsystem",
+      "url": "https://news.cision.com/se/abb/r/ny-rapport-fran-abb-och-bcg-lyfter-fram-likstromsteknikens-vaxande-roll-i-framtidens-elsystem,c4393639",
+      "date": "2026-09-09T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "The Swedish economy gears up as investment and consumption lift growth",
+      "url": "https://news.cision.com/handelsbanken/r/the-swedish-economy-gears-up-as-investment-and-consumption-lift-growth,c4393480",
+      "date": "2026-09-09T04:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB och Rolls-Royce SMR tecknar avtal om samarbete kring små modulära kärnreaktorer",
+      "url": "https://news.cision.com/se/abb/r/abb-och-rolls-royce-smr-tecknar-avtal-om-samarbete-kring-sma-modulara-karnreaktorer,c4393062",
+      "date": "2026-09-08T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF advances Insight bearing technology through collaboration with Sentea",
+      "url": "https://news.cision.com/skf/r/skf-advances-insight-bearing-technology-through-collaboration-with-sentea,c4393025",
+      "date": "2026-09-08T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "Notice Convening an Extraordinary General Meeting of AB SKF",
+      "url": "https://news.cision.com/skf/r/notice-convening-an-extraordinary-general-meeting-of-ab-skf,c4392709",
+      "date": "2026-09-07T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF’s Board takes next step in the listing of SKF Vertevo and convenes Extraordinary General Meeting",
+      "url": "https://news.cision.com/skf/r/skf-s-board-takes-next-step-in-the-listing-of-skf-vertevo-and-convenes-extraordinary-general-meeting,c4392629",
+      "date": "2026-09-07T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB publicerar sina första miljöproduktdeklarationer (EPD) inom segmentet industriella sensorer",
+      "url": "https://news.cision.com/se/abb/r/abb-publicerar-sina-forsta-miljoproduktdeklarationer--epd--inom-segmentet-industriella-sensorer,c4392553",
+      "date": "2026-09-07T07:28:38+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Irish distributor of process filtration solutions has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/irish-distributor-of-process-filtration-solutions-has-become-part-of-atlas-copco-group,c4392448",
+      "date": "2026-09-07T06:45:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor Capital Markets Update 2026",
+      "url": "https://news.cision.com/investor/r/investor-capital-markets-update-2026,c4402902",
+      "date": "2026-09-07T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB ska leverera elektrifieringsinfrastruktur till LKAB:s nya sovringsverk",
+      "url": "https://news.cision.com/se/abb/r/abb-ska-leverera-elektrifieringsinfrastruktur-till-lkab-s-nya-sovringsverk,c4391691",
+      "date": "2026-09-03T13:06:55+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Compressed air distributor in Brisbane and Melbourne has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/compressed-air-distributor-in-brisbane-and-melbourne-has-become-part-of-atlas-copco-group,c4390634",
+      "date": "2026-09-03T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "title": "Industry leaders to join forces to scale hydrogen mobility",
+      "url": "https://www.volvogroup.com/en/news-and-media/news/2026/sep/industry-leaders-to-join-forces-to-scale-hydrogen-mobility.html",
+      "date": "2026-09-03T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB upgraded to ‘BBB+’ by Standard & Poor’s Global Ratings",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-upgraded-to--bbb--by-standard---poor-s-global-ratings,c4388868",
+      "date": "2026-08-28T07:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Business Area President Power Technique Andrew Walker to retire",
+      "url": "https://news.cision.com/atlas-copco/r/business-area-president-power-technique-andrew-walker-to-retire,c4388636",
+      "date": "2026-08-27T15:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balder blir delägare i Saabs nya anläggning i Jönköping",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balder-blir-delagare-i-saabs-nya-anlaggning-i-jonkoping,c4388585",
+      "date": "2026-08-27T11:20:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB har valts ut av Statkraft för att modernisera tre norska vattenkraftverk",
+      "url": "https://news.cision.com/se/abb/r/abb-har-valts-ut-av-statkraft-for-att-modernisera-tre-norska-vattenkraftverk,c4384264",
+      "date": "2026-08-18T08:45:47+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "Vale och ABB ingår partnerskap för att påskynda den digitala transformationen inom järnmalmsverksamhet i Brasilien",
+      "url": "https://news.cision.com/se/abb/r/vale-och-abb-ingar-partnerskap-for-att-paskynda-den-digitala-transformationen-inom-jarnmalmsverksamh,c4381657",
+      "date": "2026-08-12T11:56:47+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB investerar i LevelTen Energy för att påskynda upphandling av ren energi",
+      "url": "https://news.cision.com/se/abb/r/abb-investerar-i-levelten-energy-for-att-paskynda-upphandling-av-ren-energi,c4380549",
+      "date": "2026-08-06T08:03:59+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Compressed air distributor in Corpus Christi, Texas has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/compressed-air-distributor-in-corpus-christi--texas-has-become-part-of-atlas-copco-group,c4379364",
+      "date": "2026-08-04T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY to acquire Gunnebo Entrance Control",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-to-acquire-gunnebo-entrance-control,c4379298",
+      "date": "2026-08-03T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Classic Brass in the US",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-classic-brass-in-the-us,c4377299",
+      "date": "2026-07-24T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB Interim Report Q2 2026 | January–June",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-interim-report-q2-2026---january-june,c4377189",
+      "date": "2026-07-24T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Quarterly Report Q2 2026",
+      "url": "https://news.cision.com/assa-abloy/r/quarterly-report-q2-2026,c4375615",
+      "date": "2026-07-17T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "President and CEO comments on Q2 report",
+      "url": "https://news.cision.com/atlas-copco/r/president-and-ceo-comments-on-q2-report,c4375221",
+      "date": "2026-07-16T09:02:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Second-quarter report 2026",
+      "url": "https://news.cision.com/atlas-copco/r/second-quarter-report-2026,c4375218",
+      "date": "2026-07-16T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB to publish the Interim Report April-June 2026 on July 24, 2026",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-to-publish-the-interim-report-april-june-2026-on-july-24--2026,c4375013",
+      "date": "2026-07-16T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Interim report January-June 2026",
+      "url": "https://news.cision.com/investor/r/interim-report-january-june-2026,c4402904",
+      "date": "2026-07-16T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "Resultat andra kvartalet 2026",
+      "url": "https://news.cision.com/se/abb/r/resultat-andra-kvartalet-2026,c4375146",
+      "date": "2026-07-16T05:09:29+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB utökar sitt automationserbjudande genom förvärvet av Rotork",
+      "url": "https://news.cision.com/se/abb/r/abb-utokar-sitt-automationserbjudande-genom-forvarvet-av-rotork,c4375204",
+      "date": "2026-07-16T05:02:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Chinese heating and cooling equipment manufacturer to become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/chinese-heating-and-cooling-equipment-manufacturer-to-become-part-of-atlas-copco-group,c4374953",
+      "date": "2026-07-15T16:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB förvärvar Advantics och stärker erbjudandet inom likströmsteknik",
+      "url": "https://news.cision.com/se/abb/r/abb-forvarvar-advantics-och-starker-erbjudandet-inom-likstromsteknik,c4374778",
+      "date": "2026-07-15T08:02:12+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s Interim Report January – June 2026",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-january---june-2026,c4374686",
+      "date": "2026-07-15T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Fastighets AB Balders (publ) delårsrapport januari-juni 2026",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/fastighets-ab-balders--publ--delarsrapport-januari-juni-2026,c4374298",
+      "date": "2026-07-14T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s interim report for January – June 2026 will be presented Wednesday 15 July",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-for-january---june-2026-will-be-presented-wednesday-15-july,c4369151",
+      "date": "2026-07-13T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB Robotics samarbetar med Roche om att föra ut fysisk AI till laboratorier",
+      "url": "https://news.cision.com/se/abb/r/abb-robotics-samarbetar-med-roche-om-att-fora-ut-fysisk-ai-till-laboratorier,c4373531",
+      "date": "2026-07-10T09:31:15+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Atlas Copco Group receives prestigious award for industrial assembly tool",
+      "url": "https://news.cision.com/atlas-copco/r/atlas-copco-group-receives-prestigious-award-for-industrial-assembly-tool,c4372334",
+      "date": "2026-07-08T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Inbjudan till presentation av Balders delårsrapport januari-juni 2026",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/inbjudan-till-presentation-av-balders-delarsrapport-januari-juni-2026,c4370559",
+      "date": "2026-07-03T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Q2 report 2026 and invitation to the conference call, July 16",
+      "url": "https://news.cision.com/atlas-copco/r/q2-report-2026-and-invitation-to-the-conference-call--july-16,c4370190",
+      "date": "2026-07-02T06:45:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Compressor distributor in northern Portugal has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/compressor-distributor-in-northern-portugal-has-become-part-of-atlas-copco-group,c4370186",
+      "date": "2026-07-02T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Invitation to Investor’s Q2 2026 webcast",
+      "url": "https://news.cision.com/investor/r/invitation-to-investor-s-q2-2026-webcast,c4402906",
+      "date": "2026-07-02T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB slutför förvärvet av Specialtrasfo och stärker erbjudandet av specialtransformatorer för industriella tillämpningar",
+      "url": "https://news.cision.com/se/abb/r/abb-slutfor-forvarvet-av-specialtrasfo-och-starker-erbjudandet-av-specialtransformatorer-for-industr,c4370041",
+      "date": "2026-07-01T12:07:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Invitation to the presentation of ASSA ABLOY’s Q2 report on 17 July at 9:00 a.m. (CEST)",
+      "url": "https://news.cision.com/assa-abloy/r/invitation-to-the-presentation-of-assa-abloy-s-q2-report-on-17-july-at-9-00-a-m---cest-,c4369239",
+      "date": "2026-07-01T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s interim report for January – June 2026 will be presented Wednesday 15 July",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-for-january---june-2026-will-be-presented-wednesday-15-july,c4369097",
+      "date": "2026-07-01T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Grönt ljus för nya stadsdelen Victoria i Kungens Kurva",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/gront-ljus-for-nya-stadsdelen-victoria-i-kungens-kurva,c4367462",
+      "date": "2026-06-25T11:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ABB.ST",
+      "title": "ABB och Ørsted satsar på AI för säkrare drift i dansk kraftstation",
+      "url": "https://news.cision.com/se/abb/r/abb-och-orsted-satsar-pa-ai-for-sakrare-drift-i-dansk-kraftstation,c4364356",
+      "date": "2026-06-17T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas sets 2030 strategy with updated financial targets to accelerate earnings growth",
+      "url": "https://news.cision.com/securitas/r/securitas-sets-2030-strategy-with-updated-financial-targets-to-accelerate-earnings-growth,c4364098",
+      "date": "2026-06-15T17:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Management Changes Handelsbanken",
+      "url": "https://news.cision.com/handelsbanken/r/management-changes-handelsbanken,c4361524",
+      "date": "2026-06-11T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken: Green Bond Impact Report 2025",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken--green-bond-impact-report-2025,c4359233",
+      "date": "2026-06-09T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Bockasjö och Next Step Group bildar joint venture – investerar 2 miljarder i utveckling av ett större logistikområde, Link53 i Nyköping",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/bockasjo-och-next-step-group-bildar-joint-venture---investerar-2-miljarder-i-utveckling-av-ett-storr,c4357805",
+      "date": "2026-06-04T07:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Första spadtaget taget för Balders Bovieran i Ytterby",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/forsta-spadtaget-taget-for-balders-bovieran-i-ytterby,c4356685",
+      "date": "2026-06-03T15:44:17+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balders norska joint venture-bolag Anthon Eiendom har slutfört fastighetsaffären med Olav Thon Eiendom AS",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balders-norska-joint-venture-bolag-anthon-eiendom-har-slutfort-fastighetsaffaren-med-olav-thon-eiend,c4356840",
+      "date": "2026-06-03T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Sentinel Dock & Door in Canada",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-sentinel-dock---door-in-canada,c4356240",
+      "date": "2026-06-02T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor AB to utilize mandate to repurchase shares",
+      "url": "https://news.cision.com/investor/r/investor-ab-to-utilize-mandate-to-repurchase-shares,c4355286",
+      "date": "2026-06-01T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Reminder – Invitation to Securitas’ Investor Day on June 16, 2026, in London",
+      "url": "https://news.cision.com/securitas/r/reminder---invitation-to-securitas--investor-day-on-june-16--2026--in-london,c4351144",
+      "date": "2026-05-21T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken becomes shareholder of Qivalis",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-becomes-shareholder-of-qivalis,c4350326",
+      "date": "2026-05-20T07:05:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balder har fastställt utbytesrelationen för utdelning av aktier i Norion Bank",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balder-har-faststallt-utbytesrelationen-for-utdelning-av-aktier-i-norion-bank,c4347081",
+      "date": "2026-05-11T09:55:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Årsstämma i Fastighets AB Balder (publ)",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/arsstamma-i-fastighets-ab-balder--publ-,c4346569",
+      "date": "2026-05-08T15:24:30+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Sharam Rahi tillträder som vd för Balder och presenterar ny koncernledning",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/sharam-rahi-tilltrader-som-vd-for-balder-och-presenterar-ny-koncernledning,c4346530",
+      "date": "2026-05-08T13:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Fastighets AB Balders (publ) delårsrapport januari-mars 2026",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/fastighets-ab-balders--publ--delarsrapport-januari-mars-2026,c4346196",
+      "date": "2026-05-08T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor to utilize mandate to transfer shares",
+      "url": "https://news.cision.com/investor/r/investor-to-utilize-mandate-to-transfer-shares,c4344666",
+      "date": "2026-05-07T17:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Bulletin from Investor AB’s Annual General Meeting 2026",
+      "url": "https://news.cision.com/investor/r/bulletin-from-investor-ab-s-annual-general-meeting-2026,c4402908",
+      "date": "2026-05-07T17:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken presented with Stockholm School of Economics’ Happiness Impact Award",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-presented-with-stockholm-school-of-economics--happiness-impact-award,c4345315",
+      "date": "2026-05-06T12:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Brazilian compressed air distributor in Belo Horizonte has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/brazilian-compressed-air-distributor-in-belo-horizonte-has-become-part-of-atlas-copco-group,c4344772",
+      "date": "2026-05-06T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ATCO-B.ST",
+      "title": "Compressed air distributor in Genk has become part of Atlas Copco Group",
+      "url": "https://news.cision.com/atlas-copco/r/compressed-air-distributor-in-genk-has-become-part-of-atlas-copco-group,c4344151",
+      "date": "2026-05-05T06:35:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Decisions at Securitas’ Annual General Meeting 2026",
+      "url": "https://news.cision.com/securitas/r/decisions-at-securitas--annual-general-meeting-2026,c4342150",
+      "date": "2026-04-29T15:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Resolutions at ASSA ABLOY AB’s Annual General Meeting April 28, 2026",
+      "url": "https://news.cision.com/assa-abloy/r/resolutions-at-assa-abloy-ab-s-annual-general-meeting-april-28--2026,c4341407",
+      "date": "2026-04-28T15:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Quarterly Report Q1 2026",
+      "url": "https://news.cision.com/assa-abloy/r/quarterly-report-q1-2026,c4340921",
+      "date": "2026-04-28T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Inbjudan till presentation av Balders delårsrapport januari-mars 2026",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/inbjudan-till-presentation-av-balders-delarsrapport-januari-mars-2026,c4341038",
+      "date": "2026-04-28T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB Interim Report Q1 2026 | January–March",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-interim-report-q1-2026---january-march,c4340821",
+      "date": "2026-04-28T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "War in the Middle East slows the global economy – but Sweden gains momentum as uncertainty eases",
+      "url": "https://news.cision.com/handelsbanken/r/war-in-the-middle-east-slows-the-global-economy---but-sweden-gains-momentum-as-uncertainty-eases,c4340862",
+      "date": "2026-04-28T04:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor AB supports Electrolux Group’s rights issue",
+      "url": "https://news.cision.com/investor/r/investor-ab-supports-electrolux-group-s-rights-issue,c4339426",
+      "date": "2026-04-23T15:36:44+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Moody’s Upgrades Handelsbanken’s Credit Assessment to A1",
+      "url": "https://news.cision.com/handelsbanken/r/moody-s-upgrades-handelsbanken-s-credit-assessment-to-a1,c4340056",
+      "date": "2026-04-23T14:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s Interim Report January – March 2026",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-january---march-2026,c4338145",
+      "date": "2026-04-22T05:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor Capital Markets Update 2026",
+      "url": "https://news.cision.com/investor/r/investor-capital-markets-update-2026,c4402910",
+      "date": "2026-04-21T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Interim Management Statement January-March 2026",
+      "url": "https://news.cision.com/investor/r/interim-management-statement-january-march-2026,c4402913",
+      "date": "2026-04-21T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB to publish the Interim Report January-March 2026 on April 28, 2026",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-to-publish-the-interim-report-january-march-2026-on-april-28--2026,c4336868",
+      "date": "2026-04-20T11:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s interim report for January – March 2026 will be presented Wednesday 22 April",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-for-january---march-2026-will-be-presented-wednesday-22-april,c4329920",
+      "date": "2026-04-20T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Rollerdoor Group in Portugal",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-rollerdoor-group-in-portugal,c4332206",
+      "date": "2026-04-09T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken’s interim report for January – March 2026 will be presented Wednesday 22 April",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-interim-report-for-january---march-2026-will-be-presented-wednesday-22-april,c4329899",
+      "date": "2026-04-08T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Invitation to Investor’s Q1 2026 webcast",
+      "url": "https://news.cision.com/investor/r/invitation-to-investor-s-q1-2026-webcast,c4402915",
+      "date": "2026-04-07T06:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Invitation to the presentation of ASSA ABLOY’s Q1 report on 28 April at 9:00 a.m. (CEST)",
+      "url": "https://news.cision.com/assa-abloy/r/invitation-to-the-presentation-of-assa-abloy-s-q1-report-on-28-april-at-9-00-a-m---cest-,c4329433",
+      "date": "2026-04-02T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Refund of VAT and adjustment of comparative figures due to revised accounting for Discontinued Operations",
+      "url": "https://news.cision.com/handelsbanken/r/refund-of-vat-and-adjustment-of-comparative-figures-due-to-revised-accounting-for-discontinued-opera,c4330375",
+      "date": "2026-04-01T15:33:40+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas divests Global Elite Group in the US",
+      "url": "https://news.cision.com/securitas/r/securitas-divests-global-elite-group-in-the-us,c4329588",
+      "date": "2026-04-01T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balder publicerar års- och hållbarhetsredovisning för 2025",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balder-publicerar-ars--och-hallbarhetsredovisning-for-2025,c4328544",
+      "date": "2026-03-31T14:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Kallelse till årsstämma i Fastighets AB Balder (publ)",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/kallelse-till-arsstamma-i-fastighets-ab-balder--publ-,c4328003",
+      "date": "2026-03-30T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Investor publishes Annual report 2025",
+      "url": "https://news.cision.com/investor/r/investor-publishes-annual-report-2025,c4402917",
+      "date": "2026-03-27T07:25:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Notice of Investor AB’s Annual General Meeting on May 7, 2026",
+      "url": "https://news.cision.com/investor/r/notice-of-investor-ab-s-annual-general-meeting-on-may-7--2026,c4327045",
+      "date": "2026-03-27T07:20:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "The Nomination Committee’s proposal for election of members of the Board of Directors of Investor AB",
+      "url": "https://news.cision.com/investor/r/the-nomination-committee-s-proposal-for-election-of-members-of-the-board-of-directors-of-investor-ab,c4327033",
+      "date": "2026-03-27T07:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Notice of Annual General Meeting in Securitas AB",
+      "url": "https://news.cision.com/securitas/r/notice-of-annual-general-meeting-in-securitas-ab,c4327002",
+      "date": "2026-03-26T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas publishes Annual Report for 2025",
+      "url": "https://news.cision.com/securitas/r/securitas-publishes-annual-report-for-2025,c4326989",
+      "date": "2026-03-26T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken's Annual General Meeting 2026",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-s-annual-general-meeting-2026,c4326425",
+      "date": "2026-03-25T11:05:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Guillaume Joucla appointed interim CEO of Mölnlycke",
+      "url": "https://news.cision.com/investor/r/guillaume-joucla-appointed-interim-ceo-of-molnlycke,c4402919",
+      "date": "2026-03-24T15:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Notice of Annual General Meeting in ASSA ABLOY AB",
+      "url": "https://news.cision.com/assa-abloy/r/notice-of-annual-general-meeting-in-assa-abloy-ab,c4325739",
+      "date": "2026-03-24T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas establishes Security Risk Management unit and makes changes to Group Management",
+      "url": "https://news.cision.com/securitas/r/securitas-establishes-security-risk-management-unit-and-makes-changes-to-group-management,c4324328",
+      "date": "2026-03-20T11:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas completes acquisition of Liferaft",
+      "url": "https://news.cision.com/securitas/r/securitas-completes-acquisition-of-liferaft,c4323086",
+      "date": "2026-03-18T14:10:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Invitation to Securitas’ Investor Day on June 16, 2026, in London",
+      "url": "https://news.cision.com/securitas/r/invitation-to-securitas--investor-day-on-june-16--2026--in-london,c4322170",
+      "date": "2026-03-17T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY publishes its Annual Report 2025",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-publishes-its-annual-report-2025,c4321682",
+      "date": "2026-03-16T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas Group appoints Matteo Dall’Ora as new CFO",
+      "url": "https://news.cision.com/securitas/r/securitas-group-appoints-matteo-dall-ora-as-new-cfo,c4321598",
+      "date": "2026-03-16T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balder förvärvar kommersiell fastighet i London",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balder-forvarvar-kommersiell-fastighet-i-london,c4321449",
+      "date": "2026-03-16T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken top ranked in DCM CP Investors Sweden 2026",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-top-ranked-in-dcm-cp-investors-sweden-2026,c4320685",
+      "date": "2026-03-12T13:40:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Bengt Thorsson appointed interim CEO of Piab Group",
+      "url": "https://news.cision.com/investor/r/bengt-thorsson-appointed-interim-ceo-of-piab-group,c4402921",
+      "date": "2026-03-09T13:02:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Sam’s Garage Doors in Canada",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-sam-s-garage-doors-in-canada,c4316243",
+      "date": "2026-03-04T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "BALD-B.ST",
+      "title": "Balders norska joint venture-bolag Anthon Eiendom ingår avsiktsförklaring med Thon Gruppen",
+      "url": "https://news.cision.com/se/fastighets-ab-balder/r/balders-norska-joint-venture-bolag-anthon-eiendom-ingar-avsiktsforklaring-med-thon-gruppen,c4330013",
+      "date": "2026-03-04T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires Sennco Solutions in the US",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-sennco-solutions-in-the-us,c4315793",
+      "date": "2026-03-03T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Handelsbanken publishes its Annual Report, as well as other annual reports for 2025",
+      "url": "https://news.cision.com/handelsbanken/r/handelsbanken-publishes-its-annual-report--as-well-as-other-annual-reports-for-2025,c4313527",
+      "date": "2026-02-26T13:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "INVE-B.ST",
+      "title": "Tomas Puusepp appointed Chair of the Board at Permobil",
+      "url": "https://news.cision.com/investor/r/tomas-puusepp-appointed-chair-of-the-board-at-permobil,c4402923",
+      "date": "2026-02-26T07:15:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "Quarterly Report Q4 2025",
+      "url": "https://news.cision.com/assa-abloy/r/quarterly-report-q4-2025,c4302869",
+      "date": "2026-02-05T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB Full Year Report Q4 2025 | January–December",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-full-year-report-q4-2025---january-december,c4302134",
+      "date": "2026-02-04T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Changes to Group Management",
+      "url": "https://news.cision.com/securitas/r/changes-to-group-management,c4302205",
+      "date": "2026-02-04T06:45:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Highlights of Handelsbanken’s Annual Report January – December 2025",
+      "url": "https://news.cision.com/handelsbanken/r/highlights-of-handelsbanken-s-annual-report-january---december-2025,c4302127",
+      "date": "2026-02-04T06:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas acquires Liferaft, a leading SaaS threat intelligence platform provider",
+      "url": "https://news.cision.com/securitas/r/securitas-acquires-liferaft--a-leading-saas-threat-intelligence-platform-provider,c4302152",
+      "date": "2026-02-03T21:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY acquires NSP Security in the UK",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-acquires-nsp-security-in-the-uk,c4301392",
+      "date": "2026-02-03T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SHB-A.ST",
+      "title": "Highlights of Handelsbanken’s Annual Report 2025 will be presented Wednesday 4 February",
+      "url": "https://news.cision.com/handelsbanken/r/highlights-of-handelsbanken-s-annual-report-2025-will-be-presented-wednesday-4-february,c4298878",
+      "date": "2026-02-02T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB to publish the Full-Year Report January-December 2025 on February 4, 2026",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-to-publish-the-full-year-report-january-december-2025-on-february-4--2026,c4298534",
+      "date": "2026-01-27T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB Interim Report Q3 2025 January–September",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-interim-report-q3-2025-january-september,c4262519",
+      "date": "2025-11-06T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas AB to publish the Interim Report January-September 2025 on November 6, 2025",
+      "url": "https://news.cision.com/securitas/r/securitas-ab-to-publish-the-interim-report-january-september-2025-on-november-6--2025,c4258294",
+      "date": "2025-10-29T09:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "SECU-B.ST",
+      "title": "Securitas Capital Markets Day, June 16, 2026 – Save the date",
+      "url": "https://news.cision.com/securitas/r/securitas-capital-markets-day--june-16--2026---save-the-date,c4249029",
+      "date": "2025-10-13T08:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    }
+  ],
+  "news_status": {
+    "INVE-B.ST": "OK · 24 pressmeddelanden",
+    "VOLV-B.ST": "OK · 10 pressmeddelanden",
+    "ATCO-B.ST": "OK · 24 pressmeddelanden",
+    "ASSA-B.ST": "OK · 24 pressmeddelanden",
+    "ABB.ST": "OK · 24 pressmeddelanden",
+    "SKF-B.ST": "OK · 24 pressmeddelanden",
+    "ESSITY-B.ST": "OK · 24 pressmeddelanden",
+    "SHB-A.ST": "OK · 24 pressmeddelanden",
+    "BALD-B.ST": "OK · 24 pressmeddelanden",
+    "SECU-B.ST": "OK · 24 pressmeddelanden"
+  }
 }

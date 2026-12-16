@@ -1,0 +1,75 @@
+VÄRDEKOMPASSEN 6.0 – INSTALLATION
+================================
+Denna version innehåller tio bolag, daterade rapportuppgifter, 226 verkliga
+pressmeddelanden hämtade den 16 december 2026, och tre källbelagda
+återgivningar av analyshus (SKF och ABB).
+
+1. Packa upp ZIP-filen på datorn.
+2. Öppna https://github.com/Florvik1/Vardekompassen i webbläsaren.
+   Klicka Code > Add file > Upload files.
+   Lägg följande nio filer i huvudmappen där index.html redan ligger:
+   index.html, companies.json, analyses.json, market.json, symbols.json,
+   sw.js, manifest.json, icon.png, icon512.png.
+   Välj "Commit changes". Ladda INTE upp zip-filen som enda fil.
+3. Klicka på scripts-mappen, därefter update.py, därefter pennan (Edit).
+   Markera hela den gamla koden, klistra in innehållet från nya
+   scripts/update.py och välj Commit changes.
+4. Tillbaka till Code. Klicka .github/workflows och öppna market.yml.
+   Ersätt hela den gamla koden med .github/workflows/market.yml i zip-filen.
+   Om du inte hittar filen, kontrollera befintligt filnamn: ersätt den
+   workflow som heter "Uppdatera marknadsdata", skapa inte en dubblett.
+   Filen måste ligga DIREKT i .github/workflows, inte i en inuti en annan.
+   Om ett äldre Nasdaq-test finns kan du behålla det avstängt.
+5. Settings > Pages > Build and deployment > Source > GitHub Actions.
+   (Om det redan är GitHub Actions, låt stå.)
+6. Actions > Uppdatera Värdekompassen > Run workflow > Run workflow.
+   Kontrollera att både update och deploy blir gröna.
+   Öppna jobbet update, steget "Hämta pressmeddelanden och eventuell godkänd
+   slutkurs"; där står resultat för varje källa.
+7. Öppna https://florvik1.github.io/Vardekompassen/ på iPhone.
+   Om gamla versionen syns, stäng appen och öppna hemsidan i Safari igen.
+   När 6.0 syns kan du lägga den på hemskärmen som tidigare.
+
+KURSDATA
+Ingen licensgodkänd automatisk kurskälla har verifierats. Därför är quotes
+tomt vid leverans, och appen visar externa kurslänkar och lokal registrering
+av slutkurs. Ingen falsk eller uppskattad börskurs visas.
+Om du i framtiden får rätt att publicera slutkurser kan du ange HTTPS-källan
+i repository secret MARKET_FEED_URL (och ev MARKET_FEED_TOKEN), och sätta
+repository variable ALLOW_PUBLICATION=yes. Källan måste returnera JSON:
+{"quotes":{"INVE-B.ST":{"price": ...,"currency":"SEK","kind":"close",
+"date":"YYYY-MM-DD","source":"https://..."}}}
+Exemplet beskriver formatet; det innehåller INGEN riktig kurs. Koden
+validerar datum, valuta, positivt belopp, källänk och att kind är close.
+Den verifierar inte själv leverantörens rättigheter eller kursens riktighet.
+Sätt inte ALLOW_PUBLICATION till yes innan rättigheterna är kontrollerade.
+
+NYHETER
+Alla tio bolags RSS-flöden har testats; hela artiklar återpubliceras inte.
+Nyhetsflödet sparar endast titel, datum, källa och länk.
+GitHub Actions försöker uppdatera fyra gånger varje dag (06:17, 11:17,
+16:17, 19:17 UTC; svensk tid 1–2 timmar senare). Schemaläggning kan fördröjas.
+Vid fel behålls tidigare nyheter; status visas per bolag. Olästa nyheter
+visas i appen. Ingen automatisk iOS-push är konfigurerad.
+
+RAPPORTER OCH ANALYSER
+companies.json innehåller verifierade Q3/9M-uppgifter och officiella
+rapportlänkar; dessa uppdateras inte automatiskt. För ABB är rapportvalutan
+USD. En kvartalsvinst ska inte användas som årsvinst i P/E. Uppgifterna kan
+uppdateras manuellt, och appen har lokalt sparade egna rapportuppgifter.
+analyses.json innehåller tre daterade offentliga återgivningar från
+Finwire/Börskollen och EFN. Riktkurser är inte verifierat fundamentalt värde.
+Nya analyser kräver manuell källgranskning och sparande i appen eller
+uppdatering av analyses.json. Ingen automatisk klassificering eller köpråd.
+
+FAVORITER OCH ANTECKNINGAR
+För bolag som är kvar försöker appen flytta tidigare versioners lokala
+favoriter, anteckningar, rapportuppgifter och sparade analyser till nya
+nycklar. Tidigare lokala uppgifter raderas inte; borttagna bolag visas inte.
+Data sparas på samma enhet/webbplats, inte mellan enheter.
+
+TESTER
+2026-12-16: Samtliga 10 RSS-flöden svarade med giltig XML. Hämtningsskriptet
+körde färdigt med 226 unika pressmeddelanden. JavaScript syntaxkontroll och
+data/renderingstest utan riktig webbläsare. Fullt Safari/iPhone-test och
+GitHub-publicering återstår på ditt repository.
