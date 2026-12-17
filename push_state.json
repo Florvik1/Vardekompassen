@@ -19,6 +19,12 @@
     "BALD-B.ST": false,
     "BALD-B.ST:rating": false,
     "SECU-B.ST": false,
-    "SECU-B.ST:rating": false
+    "SECU-B.ST:rating": false,
+    "ACAD.ST": false,
+    "ACAD.ST:rating": false,
+    "AZN.ST": false,
+    "AZN.ST:rating": false,
+    "SAAB-B.ST": false,
+    "SAAB-B.ST:rating": false
   }
 }
