@@ -1,6 +1,11 @@
 name: Uppdatera Värdekompassen
 on:
   workflow_dispatch:
+    inputs:
+      test_push:
+        description: "Skicka en tydligt märkt testnotis (ingen aktiesignal)"
+        type: boolean
+        default: false
   schedule:
     - cron: '17 6,11,16,19 * * *'
   push:
@@ -9,10 +14,14 @@ on:
       - index.html
       - companies.json
       - analyses.json
+      - consensus.json
       - manifest.json
       - sw.js
       - symbols.json
       - scripts/update.py
+      - scripts/consensus.py
+      - scripts/ratings.py
+      - scripts/push.py
       - .github/workflows/market.yml
       - icon.png
       - icon512.png
@@ -25,6 +34,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   update:
+    outputs:
+      published_sha: ${{ steps.release.outputs.sha }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v5
@@ -34,19 +45,24 @@ jobs:
           MARKET_FEED_TOKEN: ${{ secrets.MARKET_FEED_TOKEN }}
           ALLOW_PUBLICATION: ${{ vars.ALLOW_PUBLICATION }}
         run: python3 scripts/update.py
+      - name: Validera professionella analyser och beräkna signaler
+        run: python3 scripts/consensus.py
       - name: Spara data
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add market.json
+          git add market.json signals.json
           if ! git diff --cached --quiet; then
             git commit -m 'Uppdatera Värdekompassen-data'
             git push
           fi
+      - name: Spara versions-id
+        id: release
+        run: echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
       - name: Förbered webbplats
         run: |
           mkdir -p _site
-          cp index.html manifest.json sw.js icon.png icon512.png companies.json analyses.json symbols.json market.json _site/
+          cp index.html manifest.json sw.js icon.png icon512.png companies.json analyses.json symbols.json market.json consensus.json signals.json _site/
           touch _site/.nojekyll
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -61,3 +77,51 @@ jobs:
       - name: Publicera
         id: deployment
         uses: actions/deploy-pages@v4
+  notify:
+    needs: [update, deploy]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Kontrollera att publicerad version fortfarande är aktuell
+        id: version
+        env:
+          PUBLISHED_SHA: ${{ needs.update.outputs.published_sha }}
+        run: |
+          if [ "$(git rev-parse HEAD)" = "$PUBLISHED_SHA" ]; then
+            echo "current=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "current=false" >> "$GITHUB_OUTPUT"
+            echo "Ny commit under publiceringen; nästa körning hanterar notiser."
+          fi
+      - name: Installera Web Push
+        if: steps.version.outputs.current == 'true'
+        env:
+          VK_PUSH_ENABLED: ${{ secrets.VK_PUSH_CONFIG != '' }}
+        run: |
+          if [ "$VK_PUSH_ENABLED" = "true" ]; then
+            python3 -m pip install 'pywebpush==2.5.0'
+          fi
+      - name: Skicka endast ny kvalificerad signal eller uttrycklig testnotis
+        id: push
+        if: steps.version.outputs.current == 'true'
+        continue-on-error: true
+        env:
+          VK_PUSH_CONFIG: ${{ secrets.VK_PUSH_CONFIG }}
+          VK_TEST_PUSH: ${{ inputs.test_push }}
+        run: python3 scripts/push.py
+      - name: Spara leveransstatus (inga nycklar eller prenumerationsuppgifter)
+        if: always() && steps.version.outputs.current == 'true'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add push_state.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Spara Värdekompassen-notisstatus'
+            git pull --rebase
+            git push
+          fi
+      - name: Kontrollera leveransresultat
+        if: steps.push.outcome == 'failure'
+        run: exit 1

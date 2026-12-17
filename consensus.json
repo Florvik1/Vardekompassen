@@ -1,0 +1,1010 @@
+{
+  "schema": 1,
+  "checked_at": "2026-12-17",
+  "source": "Startgranskning av öppna professionella analyser och medier",
+  "scope": "Offentligt urval, inte full marknadskonsensus.",
+  "checks": {
+    "INVE-B.ST": {
+      "date": "2026-12-17",
+      "note": "Öppet urval: EFN och Börskollen. Flera avvaktande rekommendationer."
+    },
+    "VOLV-B.ST": {
+      "date": "2026-12-17",
+      "note": "Nyare rekommendation i EFN; fullständigt värderingsunderlag saknas."
+    },
+    "ATCO-B.ST": {
+      "date": "2026-12-17",
+      "note": "EFN visar sänkt syn på Atlas Copco A; riktkursen för A används inte för B."
+    },
+    "ASSA-B.ST": {
+      "date": "2026-12-17",
+      "note": "Färska rekommendationer återgivna av Finwire; värderingsargument begränsade."
+    },
+    "ABB.ST": {
+      "date": "2026-12-17",
+      "note": "Barclays negativa rekommendation; riktkursen är i CHF."
+    },
+    "SKF-B.ST": {
+      "date": "2026-12-17",
+      "note": "SEB och Barclays har motstridiga synsätt efter separationen av fordonsdelen."
+    },
+    "ESSITY-B.ST": {
+      "date": "2026-12-17",
+      "note": "DNB Carnegie och Nordea beskriver potential vid en förändrad bolagsstruktur; framtidsscenario är inte dagens fundamentala värde."
+    },
+    "SHB-A.ST": {
+      "date": "2026-12-17",
+      "note": "Öppet urval av rekommendationer via Börskollen; inga positiva fundamentala värdeargument verifierade."
+    },
+    "BALD-B.ST": {
+      "date": "2026-12-17",
+      "note": "Riktkurslistor finns men en hög riktkurs räcker inte för att belägga undervärdering."
+    },
+    "SECU-B.ST": {
+      "date": "2026-12-17",
+      "note": "Barclays negativ syn återgiven av EFN; full analys ej tillgänglig."
+    }
+  },
+  "records": [
+    {
+      "company": "INVE-B.ST",
+      "house": "EFN",
+      "analyst": "Jonathan Axelsson",
+      "date": "2026-12-14",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
+      "source": "Börskollen / Finwire",
+      "view": "unclear",
+      "recommendation": "Attraktivt läge enligt återgivningen",
+      "argument": "Ser ett bättre läge efter en kursnedgång och hänvisar till långsiktig tillväxt i substansvärdet. Det bekräftar inte i sig att aktien är fundamentalt undervärderad.",
+      "risk": "Rabatten är enligt artikeln liten i historiskt perspektiv; flera analyshus är avvaktande.",
+      "estimate": "",
+      "reference": "B-aktien 406,40 SEK vid stängning 11 december enligt artikeln."
+    },
+    {
+      "company": "INVE-B.ST",
+      "house": "SEB",
+      "analyst": "",
+      "date": "2026-12-14",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
+      "source": "Börskollen",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Höjd riktkurs men fortsatt behåll. Ingen uttrycklig undervärdering redovisad.",
+      "risk": "Fullständig analys saknas.",
+      "estimate": "Riktkurs 434 SEK",
+      "reference": ""
+    },
+    {
+      "company": "INVE-B.ST",
+      "house": "Kepler Cheuvreux",
+      "analyst": "",
+      "date": "2026-10-21",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
+      "source": "Börskollen",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Behåll enligt daterad sammanställning; ingen full värderingsmotivering.",
+      "risk": "Fullständig analys saknas.",
+      "estimate": "Riktkurs 443 SEK",
+      "reference": ""
+    },
+    {
+      "company": "INVE-B.ST",
+      "house": "Pareto Securities",
+      "analyst": "",
+      "date": "2026-10-19",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
+      "source": "Börskollen",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Behåll enligt daterad sammanställning; ingen full värderingsmotivering.",
+      "risk": "Fullständig analys saknas.",
+      "estimate": "Riktkurs 425 SEK",
+      "reference": ""
+    },
+    {
+      "company": "INVE-B.ST",
+      "house": "Handelsbanken",
+      "analyst": "",
+      "date": "2026-10-19",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
+      "source": "Börskollen",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Behåll enligt daterad sammanställning; ingen full värderingsmotivering.",
+      "risk": "Fullständig analys saknas.",
+      "estimate": "Riktkurs 430 SEK",
+      "reference": ""
+    },
+    {
+      "company": "INVE-B.ST",
+      "house": "DNB Carnegie",
+      "analyst": "",
+      "date": "2026-10-19",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
+      "source": "Börskollen",
+      "view": "unclear",
+      "recommendation": "Köp",
+      "argument": "Positiv rekommendation, men artikeln återger inte argument för fundamentalt värde.",
+      "risk": "Riktkurs ensam bevisar inte undervärdering.",
+      "estimate": "Riktkurs 465 SEK",
+      "reference": ""
+    },
+    {
+      "company": "VOLV-B.ST",
+      "house": "Bank of America",
+      "analyst": "",
+      "date": "2026-12-01",
+      "url": "https://efn.se/dagens-rekar-volvo-tappar-kopstampel",
+      "source": "EFN / Nyhetsbyrån Direkt",
+      "view": "cautious",
+      "recommendation": "Neutral (från köp)",
+      "argument": "BofA sänker rekommendationen för AB Volvo. Fullständig värderingsmotivering saknas.",
+      "risk": "Riktkurs är inte fundamentalt värde.",
+      "estimate": "Riktkurs 350 SEK för AB Volvo enligt artikeln; aktieserie ej uttryckligen specificerad.",
+      "reference": ""
+    },
+    {
+      "company": "ATCO-B.ST",
+      "house": "Barclays",
+      "analyst": "",
+      "date": "2026-12-14",
+      "url": "https://efn.se/barclays-sanker-flera-verkstadsjattar",
+      "source": "EFN / Bloomberg",
+      "view": "cautious",
+      "recommendation": "Jämvikt (från övervikt)",
+      "argument": "Nedgraderar synen på Atlas Copco. EFN jämför riktkursen med A-aktien; därför inte ett direkt värdeestimat för B.",
+      "risk": "Fullständig motivering och B-specifik riktkurs saknas.",
+      "estimate": "190 SEK avser jämförelse med A-aktien, inte B.",
+      "reference": ""
+    },
+    {
+      "company": "ASSA-B.ST",
+      "house": "Morgan Stanley",
+      "analyst": "",
+      "date": "2026-12-16",
+      "url": "https://www.affarsvarlden.se/aktie/assa-abloy?notification=220",
+      "source": "Affärsvärlden / Finwire",
+      "view": "cautious",
+      "recommendation": "Jämvikt",
+      "argument": "Höjd riktkurs med oförändrad neutral syn. Ingen offentlig värderingsmotivering i telegrammet.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 400 SEK",
+      "reference": ""
+    },
+    {
+      "company": "ASSA-B.ST",
+      "house": "Deutsche Bank",
+      "analyst": "",
+      "date": "2026-12-15",
+      "url": "https://www.affarsvarlden.se/aktie/assa-abloy?notification=220",
+      "source": "Affärsvärlden / Finwire",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Banken förväntar sig enligt telegrammet att marknadens tillväxtkrav är för optimistiska.",
+      "risk": "Tillväxtförväntningar kan vara för höga; full analys saknas.",
+      "estimate": "Riktkurs 380 SEK",
+      "reference": ""
+    },
+    {
+      "company": "ASSA-B.ST",
+      "house": "Danske Bank",
+      "analyst": "",
+      "date": "2026-12-15",
+      "url": "https://www.affarsvarlden.se/aktie/assa-abloy?notification=220",
+      "source": "Affärsvärlden / Finwire",
+      "view": "cautious",
+      "recommendation": "Behåll (från köp)",
+      "argument": "Sänkt rekommendation; ingen fullständig argumentation i telegrammet.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 430 SEK",
+      "reference": ""
+    },
+    {
+      "company": "ABB.ST",
+      "house": "Barclays",
+      "analyst": "",
+      "date": "2026-12-14",
+      "url": "https://efn.se/barclays-sanker-flera-verkstadsjattar",
+      "source": "EFN / Bloomberg",
+      "view": "cautious",
+      "recommendation": "Undervikt",
+      "argument": "Sänker synen från neutral. Ingen fullständig värderingsmotivering framgår.",
+      "risk": "CHF-riktkurs kan inte jämföras direkt med Stockholmskurs i SEK.",
+      "estimate": "Riktkurs 59 CHF för Schweiznoteringen",
+      "reference": ""
+    },
+    {
+      "company": "SKF-B.ST",
+      "house": "SEB",
+      "analyst": "",
+      "date": "2026-12-10",
+      "url": "https://www.borskollen.se/nyheter/27/analytikernas-val-fem-farska-koptips-infor-2027",
+      "source": "Börskollen / Finwire",
+      "view": "undervalued",
+      "recommendation": "Köp (från behåll)",
+      "argument": "Enligt återgivningen bedömer SEB att värderingen omkring 10× EV/EBIT är för låg efter att fordonsverksamheten skilts ut. Banken väntar bättre marginaler.",
+      "risk": "Konjunktur och förbättringarna kan utebli. Barclays har en försiktigare syn. Originalanalysens fulla antaganden saknas.",
+      "estimate": "Riktkurs 330 SEK (inte uppmätt fundamentalt värde)",
+      "reference": ""
+    },
+    {
+      "company": "SKF-B.ST",
+      "house": "Barclays",
+      "analyst": "",
+      "date": "2026-12-14",
+      "url": "https://efn.se/barclays-sanker-flera-verkstadsjattar",
+      "source": "EFN / Bloomberg",
+      "view": "cautious",
+      "recommendation": "Undervikt (från jämvikt)",
+      "argument": "Försiktigare syn än SEB. Öppen källa anger inte hela värderingsmodellen.",
+      "risk": "Fullständiga antaganden ej tillgängliga.",
+      "estimate": "Riktkurs 250 SEK",
+      "reference": "265,40 SEK vid stängning 14 december enligt EFN."
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "house": "DNB Carnegie",
+      "analyst": "",
+      "date": "2026-12-03",
+      "url": "https://www.carnegie.se/nyheter/case-strukturgrepp-baddar-for-uppvardering/",
+      "source": "DNB Carnegie, egen öppen publikation",
+      "view": "unclear",
+      "recommendation": "Köp",
+      "argument": "Ser möjlighet till högre multiplar om Consumer Tissue avyttras. Aktien har haft pressade multiplar under flera år. Det är ett villkorat framtidscase, inte säker undervärdering idag.",
+      "risk": "Svag volymtillväxt, volatil lönsamhet, förvärv och fortsatt kortsiktig motvind.",
+      "estimate": "Riktkurs 325 SEK",
+      "reference": ""
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "house": "Nordea",
+      "analyst": "",
+      "date": "2026-12-15",
+      "url": "https://efn.se/nordea-ser-slaglage-i-essity-spar-42-procents-totalavkastning",
+      "source": "EFN / Nyhetsbyrån Direkt",
+      "view": "unclear",
+      "recommendation": "Köp",
+      "argument": "Framtidsscenario med möjlig avyttring av Consumer Tissue, återköp, förvärv och besparingar. Uppskattat scenario inklusive utdelningar är inte aktuellt fundamentalt värde.",
+      "risk": "Omstruktureringen och besparingarna kan utebli; kostnadsinflation pressar resultatet.",
+      "estimate": "Riktkurs 330 SEK; annat scenario 415 SEK inklusive utdelningar 2029",
+      "reference": "292,60 SEK vid stängning 14 december enligt artikeln."
+    },
+    {
+      "company": "SHB-A.ST",
+      "house": "SEB",
+      "analyst": "",
+      "date": "2026-12-16",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs",
+      "source": "Börskollen, daterad riktkurslista läst 17 december",
+      "view": "cautious",
+      "recommendation": "Sälj",
+      "argument": "Riktkurs höjd men negativ rekommendation. Inga fullständiga värderingsargument i listan.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 140 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SHB-A.ST",
+      "house": "Barclays",
+      "analyst": "",
+      "date": "2026-12-04",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs",
+      "source": "Börskollen, riktkurslista",
+      "view": "cautious",
+      "recommendation": "Jämvikt",
+      "argument": "Neutral rekommendation.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 150 SEK",
+      "reference": ""
+    },
+    {
+      "company": "BALD-B.ST",
+      "house": "SB1 Markets",
+      "analyst": "",
+      "date": "2026-10-26",
+      "url": "https://www.borskollen.se/aktie/balder/riktkurs",
+      "source": "Börskollen, riktkurslista",
+      "view": "unclear",
+      "recommendation": "Köp",
+      "argument": "Positiv rekommendation utan offentlig fundamental värderingsmotivering i listan.",
+      "risk": "En riktkurs ger inte i sig ett argument för undervärdering.",
+      "estimate": "Riktkurs 65 SEK",
+      "reference": ""
+    },
+    {
+      "company": "BALD-B.ST",
+      "house": "Pareto Securities",
+      "analyst": "",
+      "date": "2026-10-26",
+      "url": "https://www.borskollen.se/aktie/balder/riktkurs",
+      "source": "Börskollen, riktkurslista",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Neutral rekommendation.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 52 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SECU-B.ST",
+      "house": "Barclays",
+      "analyst": "",
+      "date": "2026-11-27",
+      "url": "https://efn.se/dagens-rekar-ny-bevakning-med-saljstampel-for-securitas",
+      "source": "EFN / Nyhetsbyrån Direkt",
+      "view": "cautious",
+      "recommendation": "Undervikt",
+      "argument": "Barclays inleder bevakning med negativ syn. Hela analysen finns inte i artikeln.",
+      "risk": "Fullständig motivering ej tillgänglig.",
+      "estimate": "Riktkurs 145 SEK",
+      "reference": "164,70 SEK vid stängning 26 november enligt EFN."
+    },
+    {
+      "company": "ASSA-B.ST",
+      "house": "Pareto Securities",
+      "analyst": null,
+      "date": "2026-12-17",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/assa-abloy-ett-attraktivt-defensivt-val-enligt-pareto-hojer-riktkurs-ce7850dcd188fe22",
+      "view": "undervalued",
+      "recommendation": "Köp",
+      "argument": "Pareto bedömer värderingen utifrån prognosen för 2027 som attraktiv i förhållande till det historiska snittet.",
+      "risk": "Prognosen om lönsamhet, prisutveckling och jämförelsemultiplar kan slå fel.",
+      "estimate": "Riktkurs 440 SEK, ej fundamentalt värde",
+      "reference": ""
+    }
+  ],
+  "ratings": [
+    {
+      "company": "INVE-B.ST",
+      "instrument": "INVE-B.ST",
+      "date": "2026-12-14",
+      "house": "SEB",
+      "recommendation": "hold",
+      "target": 434,
+      "currency": "SEK",
+      "source": "Börskollen, 14 december",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
+    },
+    {
+      "company": "INVE-B.ST",
+      "instrument": "INVE-B.ST",
+      "date": "2026-10-21",
+      "house": "Kepler Cheuvreux",
+      "recommendation": "hold",
+      "target": 443,
+      "currency": "SEK",
+      "source": "Börskollen, 14 december",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
+    },
+    {
+      "company": "INVE-B.ST",
+      "instrument": "INVE-B.ST",
+      "date": "2026-10-19",
+      "house": "Pareto Securities",
+      "recommendation": "hold",
+      "target": 425,
+      "currency": "SEK",
+      "source": "Börskollen, 14 december",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
+    },
+    {
+      "company": "INVE-B.ST",
+      "instrument": "INVE-B.ST",
+      "date": "2026-10-19",
+      "house": "Handelsbanken",
+      "recommendation": "hold",
+      "target": 430,
+      "currency": "SEK",
+      "source": "Börskollen, 14 december",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
+    },
+    {
+      "company": "INVE-B.ST",
+      "instrument": "INVE-B.ST",
+      "date": "2026-10-19",
+      "house": "DNB Carnegie",
+      "recommendation": "buy",
+      "target": 465,
+      "currency": "SEK",
+      "source": "Börskollen, 14 december",
+      "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "instrument": "ASSA-B.ST",
+      "date": "2026-12-17",
+      "house": "Pareto Securities",
+      "recommendation": "buy",
+      "target": 440,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/assa-abloy-ett-attraktivt-defensivt-val-enligt-pareto-hojer-riktkurs-ce7850dcd188fe22"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "instrument": "ASSA-B.ST",
+      "date": "2026-12-16",
+      "house": "Evercore ISI",
+      "recommendation": "hold",
+      "target": 415,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://www.marketscreener.com/news/evercore-isi-raises-its-target-price-for-assa-abloy-to-sek-415-395-reiterates-in-line-bn-ce7850dfdf8af322"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "instrument": "ASSA-B.ST",
+      "date": "2026-12-16",
+      "house": "Morgan Stanley",
+      "recommendation": "hold",
+      "target": 400,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://www.marketscreener.com/news/morgan-stanley-raises-price-target-for-assa-abloy-to-400-kronor-396-reiterates-equal-weight-bn-ce7850dfdf88f724"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "instrument": "ASSA-B.ST",
+      "date": "2026-12-15",
+      "house": "Danske Bank",
+      "recommendation": "hold",
+      "target": 430,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/dagens-aktierekommendationer-i-oversikt-ce7850ded08ff027"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "instrument": "ASSA-B.ST",
+      "date": "2026-12-15",
+      "house": "Deutsche Bank",
+      "recommendation": "hold",
+      "target": 380,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/deutsche-bank-tror-att-marknadens-tillvaxtforvantningar-p-assa-abloy-ar-for-hoga-ce7850dede8cfe25"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "instrument": "ASSA-B.ST",
+      "date": "2026-12-15",
+      "house": "Barclays",
+      "recommendation": "buy",
+      "target": 467,
+      "currency": "SEK",
+      "source": "Börskollen, 15 december",
+      "url": "https://www.borskollen.se/aktie/assa-abloy/riktkurs"
+    },
+    {
+      "company": "ABB.ST",
+      "instrument": "ABB.ST",
+      "date": "2026-12-17",
+      "house": "DNB Carnegie",
+      "recommendation": "buy",
+      "target": 1015,
+      "currency": "SEK",
+      "source": "Finwire via Börsvärlden",
+      "url": "https://borsvarlden.com/finwire/FWM010789C"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-12-10",
+      "house": "SEB",
+      "recommendation": "buy",
+      "target": 330,
+      "currency": "SEK",
+      "source": "EFN",
+      "url": "https://efn.se/astra-zeneca-och-skf-hojs-till-kop-har-ar-dagens-rekar"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-12-14",
+      "house": "Barclays",
+      "recommendation": "sell",
+      "target": 250,
+      "currency": "SEK",
+      "source": "EFN",
+      "url": "https://efn.se/barclays-sanker-flera-verkstadsjattar"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-12-04",
+      "house": "BNP Paribas",
+      "recommendation": "sell",
+      "target": 250,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-12-02",
+      "house": "Deutsche Bank",
+      "recommendation": "buy",
+      "target": 290,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-11-25",
+      "house": "SB1 Markets",
+      "recommendation": "buy",
+      "target": 350,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-11-24",
+      "house": "Morgan Stanley",
+      "recommendation": "hold",
+      "target": 270,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-11-19",
+      "house": "DNB Carnegie",
+      "recommendation": "buy",
+      "target": 345,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-11-13",
+      "house": "JP Morgan",
+      "recommendation": "hold",
+      "target": 300,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-10-30",
+      "house": "Goldman Sachs",
+      "recommendation": "sell",
+      "target": 236,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "SKF-B.ST",
+      "instrument": "SKF-B.ST",
+      "date": "2026-10-21",
+      "house": "ABG Sundal Collier",
+      "recommendation": "hold",
+      "target": 275,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/skf/riktkurs"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "instrument": "ESSITY-B.ST",
+      "date": "2026-12-03",
+      "house": "DNB Carnegie",
+      "recommendation": "buy",
+      "target": 325,
+      "currency": "SEK",
+      "source": "DNB Carnegie, egen analys",
+      "url": "https://www.carnegie.se/nyheter/case-strukturgrepp-baddar-for-uppvardering/"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "instrument": "ESSITY-B.ST",
+      "date": "2026-12-15",
+      "house": "Nordea",
+      "recommendation": "buy",
+      "target": 330,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/nordea-hojer-riktkursen-for-essity-a-ser-betydande-potential-i-omstrukturering-ce7850dedf81f020"
+    },
+    {
+      "company": "SHB-A.ST",
+      "instrument": "SHB-A.ST",
+      "date": "2026-12-16",
+      "house": "SEB",
+      "recommendation": "sell",
+      "target": 140,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs"
+    },
+    {
+      "company": "SHB-A.ST",
+      "instrument": "SHB-A.ST",
+      "date": "2026-12-16",
+      "house": "Intesa Sanpaolo",
+      "recommendation": "sell",
+      "target": 151,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs"
+    },
+    {
+      "company": "SHB-A.ST",
+      "instrument": "SHB-A.ST",
+      "date": "2026-12-04",
+      "house": "Barclays",
+      "recommendation": "hold",
+      "target": 150,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs"
+    },
+    {
+      "company": "SHB-A.ST",
+      "instrument": "SHB-A.ST",
+      "date": "2026-12-02",
+      "house": "Goldman Sachs",
+      "recommendation": "sell",
+      "target": 151,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs"
+    },
+    {
+      "company": "SHB-A.ST",
+      "instrument": "SHB-A.ST",
+      "date": "2026-12-02",
+      "house": "JP Morgan",
+      "recommendation": "hold",
+      "target": 161,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs"
+    },
+    {
+      "company": "BALD-B.ST",
+      "instrument": "BALD-B.ST",
+      "date": "2026-10-26",
+      "house": "SB1 Markets",
+      "recommendation": "buy",
+      "target": 65,
+      "currency": "SEK",
+      "source": "Nyhetsbyrån Finwire via Placera",
+      "url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261026"
+    },
+    {
+      "company": "BALD-B.ST",
+      "instrument": "BALD-B.ST",
+      "date": "2026-10-26",
+      "house": "Pareto Securities",
+      "recommendation": "hold",
+      "target": 52,
+      "currency": "SEK",
+      "source": "Nyhetsbyrån Finwire via Placera",
+      "url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261026"
+    },
+    {
+      "company": "BALD-B.ST",
+      "instrument": "BALD-B.ST",
+      "date": "2026-10-23",
+      "house": "SEB",
+      "recommendation": "buy",
+      "target": 63,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/balder/riktkurs"
+    },
+    {
+      "company": "BALD-B.ST",
+      "instrument": "BALD-B.ST",
+      "date": "2026-10-23",
+      "house": "DNB Carnegie",
+      "recommendation": "hold",
+      "target": 52,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/balder/riktkurs"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-12-15",
+      "house": "Pareto Securities",
+      "recommendation": "buy",
+      "target": 180,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://www.marketscreener.com/news/pareto-securities-raises-price-target-for-securitas-to-180-kronor-175-reiterates-buy-ce7850dede8bf122"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-12-09",
+      "house": "Bank of America",
+      "recommendation": "sell",
+      "target": 148,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/bofa-sanker-securitas-till-underperform-a-ser-begransad-marginalpotential-ce7850dbd98af720"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-11-27",
+      "house": "Barclays",
+      "recommendation": "sell",
+      "target": 145,
+      "currency": "SEK",
+      "source": "EFN",
+      "url": "https://efn.se/dagens-rekar-ny-bevakning-med-saljstampel-for-securitas"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-12-15",
+      "house": "ABG Sundal Collier",
+      "recommendation": "buy",
+      "target": 178,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-12-04",
+      "house": "JP Morgan",
+      "recommendation": "hold",
+      "target": 175,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-10-26",
+      "house": "SEB",
+      "recommendation": "buy",
+      "target": 180,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
+    },
+    {
+      "company": "SECU-B.ST",
+      "instrument": "SECU-B.ST",
+      "date": "2026-10-23",
+      "house": "DNB Carnegie",
+      "recommendation": "buy",
+      "target": 190,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "instrument": "VOLV-B.ST",
+      "date": "2026-12-07",
+      "house": "Deutsche Bank",
+      "recommendation": "hold",
+      "target": 380,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/volvo/riktkurs"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "instrument": "VOLV-B.ST",
+      "date": "2026-12-04",
+      "house": "BNP Paribas",
+      "recommendation": "buy",
+      "target": 407,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/volvo/riktkurs"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "instrument": "VOLV-B.ST",
+      "date": "2026-12-01",
+      "house": "Bank of America",
+      "recommendation": "hold",
+      "target": null,
+      "currency": null,
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/volvo/riktkurs"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "instrument": "VOLV-B.ST",
+      "date": "2026-11-04",
+      "house": "Goldman Sachs",
+      "recommendation": "buy",
+      "target": 349,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/volvo/riktkurs"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "instrument": "VOLV-B.ST",
+      "date": "2026-11-02",
+      "house": "Citigroup",
+      "recommendation": "hold",
+      "target": 318,
+      "currency": "SEK",
+      "source": "Börskollen, riktkurser",
+      "url": "https://www.borskollen.se/aktie/volvo/riktkurs"
+    },
+    {
+      "company": "VOLV-B.ST",
+      "instrument": "VOLV-B.ST",
+      "date": "2026-12-15",
+      "house": "DNB Carnegie",
+      "recommendation": "sell",
+      "target": 295,
+      "currency": "SEK",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/dnb-carnegie-hojer-riktkursen-for-volvo-till-295-kronor-285-upprepar-salj-ce7850dedf8dfe2c"
+    }
+  ],
+  "prices": {
+    "INVE-B.ST": {
+      "instrument": "INVE-B.ST",
+      "price": 405.45,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://markets.ptc.ft.markitdigital.com/data/equities/tearsheet/summary?s=INVE+B%3ASTO",
+      "source": "Financial Times, daterad kursreferens"
+    },
+    "VOLV-B.ST": {
+      "instrument": "VOLV-B.ST",
+      "price": 331.1,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.marketscreener.com/kurs/aktie/AB-VOLVO-6492152/kurser/",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "ATCO-B.ST": {
+      "instrument": "ATCO-B.ST",
+      "price": 162.1,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://markets.ptc.ft.markitdigital.com/data/equities/tearsheet/summary?s=ATCO+B%3ASTO",
+      "source": "Financial Times, daterad kursreferens"
+    },
+    "ASSA-B.ST": {
+      "instrument": "ASSA-B.ST",
+      "price": 384.4,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.marketscreener.com/nyheter/assa-abloy-ett-attraktivt-defensivt-val-enligt-pareto-hojer-riktkurs-ce7850dcd188fe22",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "ABB.ST": {
+      "instrument": "ABB.ST",
+      "price": 812.6,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://finance.yahoo.com/quote/ABB.ST/history/",
+      "source": "Yahoo Finance, daterad kursreferens"
+    },
+    "SKF-B.ST": {
+      "instrument": "SKF-B.ST",
+      "price": 265.4,
+      "date": "2026-12-14",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://efn.se/barclays-sanker-flera-verkstadsjattar",
+      "source": "EFN, kursreferens i artikel"
+    },
+    "ESSITY-B.ST": {
+      "instrument": "ESSITY-B.ST",
+      "price": 293.2,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.investing.com/equities/essity-ab-b-historical-data",
+      "source": "Investing.com, daterad kursreferens"
+    },
+    "SHB-A.ST": {
+      "instrument": "SHB-A.ST",
+      "price": 151.4,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.marketscreener.com/kurs/aktie/SVENSKA-HANDELSBANKEN-AB-22252916/?iSubCodezb=31285367",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "BALD-B.ST": {
+      "instrument": "BALD-B.ST",
+      "price": 57.48,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.investing.com/equities/fastighets-ab-balder-historical-data",
+      "source": "Investing.com, daterad kursreferens"
+    },
+    "SECU-B.ST": {
+      "instrument": "SECU-B.ST",
+      "price": 162.3,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://lt.morningstar.com/1c6qh1t6k9/stockreport/default.aspx?ClientFund=0&CurrencyId=GBP&Id=0P0000A6H0&SecurityToken=0P0000A6H0%5D3%5D0%5DE0EXG%24XSTO&tab=2&vw=sp",
+      "source": "Morningstar, daterad kursreferens"
+    }
+  },
+  "rating_checks": {
+    "INVE-B.ST": {
+      "date": "2026-12-17",
+      "ready": true,
+      "note": "Senaste fem daterade rekommendationerna i den öppna källan; inkluderar fyra avvaktande. Inte full marknadskonsensus."
+    },
+    "VOLV-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "ATCO-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "ASSA-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "ABB.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "SKF-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "ESSITY-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "SHB-A.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "BALD-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "SECU-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    }
+  }
+}
