@@ -212,7 +212,8 @@
             "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "VOLV-B.ST": {
       "status": "none",
@@ -327,7 +328,8 @@
             "url": "https://www.borskollen.se/aktie/volvo/riktkurs"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "ATCO-B.ST": {
       "status": "none",
@@ -375,7 +377,8 @@
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": null,
         "records": []
-      }
+      },
+      "closing_highs": {}
     },
     "ASSA-B.ST": {
       "status": "partial",
@@ -532,7 +535,8 @@
             "url": "https://www.borskollen.se/aktie/assa-abloy/riktkurs"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "ABB.ST": {
       "status": "none",
@@ -592,7 +596,8 @@
             "url": "https://borsvarlden.com/finwire/FWM010789C"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "SKF-B.ST": {
       "status": "partial",
@@ -765,7 +770,8 @@
             "url": "https://www.borskollen.se/aktie/skf/riktkurs"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "ESSITY-B.ST": {
       "status": "none",
@@ -850,7 +856,8 @@
             "url": "https://www.carnegie.se/nyheter/case-strukturgrepp-baddar-for-uppvardering/"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "SHB-A.ST": {
       "status": "none",
@@ -968,7 +975,8 @@
             "url": "https://www.borskollen.se/aktie/svenska-handelsbanken/riktkurs"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "BALD-B.ST": {
       "status": "none",
@@ -1075,7 +1083,8 @@
             "url": "https://www.borskollen.se/aktie/balder/riktkurs"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "SECU-B.ST": {
       "status": "none",
@@ -1201,7 +1210,8 @@
             "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "ACAD.ST": {
       "status": "partial",
@@ -1311,7 +1321,8 @@
             "currency": "SEK"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "AZN.ST": {
       "status": "partial",
@@ -1424,7 +1435,8 @@
             "currency": "SEK"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     },
     "SAAB-B.ST": {
       "status": "none",
@@ -1697,7 +1709,8 @@
             "currency": "SEK"
           }
         ]
-      }
+      },
+      "closing_highs": {}
     }
   }
 }
