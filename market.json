@@ -1,8 +1,22 @@
 {
-  "checked_at": "2026-12-16T21:06:02.759495+00:00",
+  "checked_at": "2026-12-17T07:09:02.773405+00:00",
   "quotes": {},
   "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
   "news": [
+    {
+      "company": "ABB.ST",
+      "title": "Forskning om att omvandla koldioxid belönas med stort ABB-stipendium",
+      "url": "https://news.cision.com/se/abb/r/forskning-om-att-omvandla-koldioxid-belonas-med-stort-abb-stipendium,c4438099",
+      "date": "2026-12-17T07:00:11+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Invitation to presentation of Essity’s report for quarter 4 and full year 2026",
+      "url": "https://news.cision.com/essity/r/invitation-to-presentation-of-essity-s-report-for-quarter-4-and-full-year-2026,c4427471",
+      "date": "2026-12-17T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
     {
       "company": "SKF-B.ST",
       "title": "SKF to acquire Dynamox; accelerating growth in services and AI-driven predictive maintenance",
