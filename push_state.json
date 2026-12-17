@@ -1,1 +1,24 @@
-{"sent":{}}
+{
+  "active": {
+    "INVE-B.ST": false,
+    "INVE-B.ST:rating": false,
+    "VOLV-B.ST": false,
+    "VOLV-B.ST:rating": false,
+    "ATCO-B.ST": false,
+    "ATCO-B.ST:rating": false,
+    "ASSA-B.ST": false,
+    "ASSA-B.ST:rating": false,
+    "ABB.ST": false,
+    "ABB.ST:rating": false,
+    "SKF-B.ST": false,
+    "SKF-B.ST:rating": false,
+    "ESSITY-B.ST": false,
+    "ESSITY-B.ST:rating": false,
+    "SHB-A.ST": false,
+    "SHB-A.ST:rating": false,
+    "BALD-B.ST": false,
+    "BALD-B.ST:rating": false,
+    "SECU-B.ST": false,
+    "SECU-B.ST:rating": false
+  }
+}
