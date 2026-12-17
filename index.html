@@ -1,11 +1,13 @@
 <!doctype html>
-<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#122820"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Värdekompassen 7.1</title>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#122820"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Värdekompassen 7.2</title>
 <style>
 :root{color-scheme:dark;--bg:#122820;--panel:#1b382c;--line:#345344;--text:#f0f4ed;--muted:#b9c9bd;--accent:#c5e5a5;--warn:#edd4a1}
 *{box-sizing:border-box}body{margin:0 auto;max-width:780px;padding:calc(18px + env(safe-area-inset-top)) 16px calc(88px + env(safe-area-inset-bottom));background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,sans-serif}
 header{display:flex;align-items:center;gap:12px;margin-bottom:18px}header img{width:44px;height:44px;border-radius:12px}h1{font-size:23px;margin:0;letter-spacing:-.7px}h2{font-size:24px;margin:8px 0 12px;line-height:1.2}h3{font-size:17px;margin:0 0 9px}p{margin:7px 0 12px;color:var(--muted)}small,.sub{color:var(--muted);font-size:13px}a{color:var(--accent);overflow-wrap:anywhere}button,input,select,textarea{font:inherit;color:var(--text)}button{cursor:pointer;background:#284b39;border:1px solid #44644e;border-radius:11px;padding:10px 13px;min-height:44px}button:hover,button:focus-visible{border-color:var(--accent)}button.primary{background:var(--accent);color:#152f21;border:0;font-weight:700}button.ghost{background:transparent}button.star{font-size:23px;min-width:44px;padding:4px 11px;color:var(--accent);flex-shrink:0}input,select,textarea{width:100%;border:1px solid var(--line);border-radius:9px;padding:11px;background:#10261c;font-size:16px;min-width:0}textarea{min-height:96px;resize:vertical}label{display:block;color:var(--muted);font-size:14px;margin:10px 0}label input,label select,label textarea{margin-top:5px}section,article,.card{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:15px;margin-bottom:12px}section.flat{background:transparent;border:0;padding:0}.row{display:flex;align-items:center;justify-content:space-between;gap:10px}.wrap{display:flex;gap:9px;flex-wrap:wrap;align-items:center}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{border-radius:10px;padding:11px;background:#142e23;min-width:0}.metric small{display:block}.metric b{font-size:19px;display:block;overflow-wrap:anywhere}.company-row{display:flex;align-items:center;gap:12px}.company-row .open{flex:1;background:transparent;text-align:left;border:0;padding:0;min-width:0}.company-row .open b{font-size:18px}.company-row .open small{display:block}.tag{display:inline-block;border:1px solid #648060;border-radius:20px;padding:2px 9px;color:var(--accent);font-size:12px}.warning{color:var(--warn)}.titlelink{font-weight:650;text-decoration:none;color:var(--text)}.titlelink:hover{text-decoration:underline}.newsitem{border-top:1px solid var(--line);padding:13px 0}.newsitem:first-of-type{border-top:0}.newsitem p{margin:3px 0}.nav{position:fixed;bottom:0;left:0;right:0;background:#11251d;border-top:1px solid var(--line);padding:6px 6px calc(7px + env(safe-area-inset-bottom));display:flex;justify-content:center;z-index:5}.nav button{flex:1;max-width:150px;min-width:0;padding:5px 2px;background:transparent;border:0;color:var(--muted);font-size:11px;line-height:1.4}.nav button b{display:block;font-size:19px;font-weight:400}.nav button.active{color:var(--accent);background:#294333}.note{border-left:3px solid #b6d59c;padding-left:10px}.break{overflow-wrap:anywhere}details{margin-top:10px}summary{cursor:pointer;color:var(--accent);padding:8px 0}.sep{border-top:1px solid var(--line);margin:14px 0}.sr{position:absolute;left:-10000px}.count{color:var(--accent);font-variant-numeric:tabular-nums}table{width:100%;border-collapse:collapse;font-size:14px}td{padding:9px 0;border-bottom:1px solid var(--line);vertical-align:top}td:last-child{text-align:right;font-weight:650}footer{margin-top:8px;color:var(--muted);font-size:12px}@media(max-width:350px){body{padding-left:10px;padding-right:10px}.metric b{font-size:16px}.nav button{font-size:10px}}
+/* Local portfolio */
+.portfoliohero{background:linear-gradient(145deg,#244837,#1a362b);border:1px solid #5b7c61;padding:18px}.portfolioBig{font-size:clamp(28px,8vw,42px);font-weight:760;letter-spacing:-1.4px;margin:6px 0 12px}.psummary,.pdetails{margin:12px 0}.psummary small,.pdetails small{display:block}.psummary b,.pdetails b{display:block;font-size:16px}.portfolioPrivate{font-size:13px}.pbar{display:flex;height:17px;border-radius:20px;overflow:hidden;background:#3a5146;margin:13px 0}.palloc .row{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}.palloc .row:last-child{border:0}.pholding h3{margin:0}.pamount{text-align:right;white-space:nowrap}.pamount b{font-size:20px;display:block}.pamount small{font-size:12px}.pcheck{display:flex;align-items:center;gap:8px}.pcheck input{width:auto;margin:0;accent-color:var(--accent)}#portfolioform .grid label{min-width:0}#portfolioform .grid input{width:100%;min-width:0}.nav button{font-size:10px;overflow-wrap:normal;white-space:nowrap}.nav button b{font-size:19px}@media(max-width:350px){.nav button{font-size:9px}.pholding .pamount b{font-size:17px}.pamount small{font-size:11px}}
 </style></head>
-<body><header><img src="icon.png" alt=""><div><h1>Värdekompassen</h1><small>7.1 · Konsensusbevakning</small></div></header>
+<body><header><img src="icon.png" alt=""><div><h1>Värdekompassen</h1><small>7.2 · Bevakning & portfölj</small></div></header>
 <main id="app"><p>Läser bolag och källor…</p></main><nav class="nav" id="nav" aria-label="Huvudmeny"></nav>
 <script>
 'use strict';
@@ -15,7 +17,7 @@ function read(key,d){try{return JSON.parse(localStorage.getItem(key))??d}catch{r
 function save(key,v){try{localStorage.setItem(key,JSON.stringify(v));return true}catch{alert('Kunde inte spara på enheten.');return false}}
 function safe(u){try{let p=new URL(u);return ['https:','http:'].includes(p.protocol)&&!p.username&&!p.password?p.href:''}catch{return ''}}
 function link(u,s,cl=''){let url=safe(u);return url?'<a class="'+esc(cl)+'" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(s)+'</a>':esc(s)}
-const tabs=[['Hem','⌂'],['Bolag','▤'],['Nyheter','◉'],['Analyser','◈'],['Favoriter','☆']];
+const tabs=[['Hem','⌂'],['Portfölj','▥'],['Bolag','▤'],['Nyheter','◉'],['Analyser','◈'],['Favoriter','☆']];
 let tab='Hem',active=null,query='',newsFilter='',unreadOnly=false,analysisFilter='',snapshot={},companies=[],analyses=[],loadError='',offline=false;
 const oldIds=['INVE-B.ST','VOLV-B.ST','ATCO-B.ST','ASSA-B.ST','ESSITY-B.ST','SKF-B.ST',null,'SECU-B.ST','SHB-A.ST'];
 let fav=read('vk6fav',null),notes=read('vk6notes',null),own=read('vk6analyses',null),fund=read('vk6fund',null),manual=read('vk6manual',{}),seen=read('vk6seen',[]);
@@ -53,6 +55,7 @@ function newsView(){let all=news().filter(n=>(!newsFilter||n.company===newsFilte
 function analysisView(){let all=analyses.filter(a=>!analysisFilter||a.company===analysisFilter),personal=own.map((a,i)=>[a,i]).filter(([a])=>!analysisFilter||a.company===analysisFilter),name=company(analysisFilter)?.name||'svenska kvalitetsaktier';return '<h2>Expertanalyser</h2><section><h3>Granskad konsensus</h3><p>Öppna bolaget för de senaste granskade bedömningarna.</p>'+signalRows().filter(([c])=>!analysisFilter||c.id===analysisFilter).map(([c,x])=>row7(c,x)).join('')+'</section><p>Startpaketet innehåller daterade, offentliga återgivningar av professionella bedömningar. Automatiska pressmeddelanden klassas aldrig som expertanalyser.</p><section><label>Bolag<select id="analysisfilter">'+selectCo(analysisFilter)+'</select></label><h3>Hitta nya analyser</h3><div class="wrap">'+['efn.se','affarsvarlden.se','aktiespararna.se','borskollen.se'].map(d=>link('https://www.google.com/search?'+new URLSearchParams({q:'site:'+d+' '+name+' analys riktkurs',tbs:'qdr:m'}),d)).join('')+'</div><small>Externa källor kan kräva abonnemang. Läs originalet.</small></section>'+(all.length?all.map(a=>analysisCard(a)).join(''):'<p>Inga verifierade expertanalyser i det valda urvalet.</p>')+'<h3>Egna sparade analyser</h3>'+ (personal.length?personal.map(([a,i])=>analysisCard(a,i)).join(''):'<p>Du har ännu inga sparade analyser i urvalet.</p>')+'<section><h3>Spara en analys med källa</h3><form id="analysisForm"><label>Bolag<select name="company">'+selectCo(analysisFilter,false)+'</select></label><label>Analytiker / analyshus<input name="author" required></label><label>Publiceringsdatum<input name="date" type="date" max="'+today()+'" required></label><label>Källänk<input name="url" type="url" required></label><label>Typ<select name="type"><option>Riktkurs</option><option>Fundamentalt värde</option><option>Ingen värdesiffra</option></select></label><label>Estimat och valuta<input name="estimate"></label><label>Argument<textarea name="argument" required></textarea></label><label>Risker / motargument<textarea name="risk" required></textarea></label><button class="primary">Spara lokalt</button></form></section>'}
 function calcFields(c){let m=$('method').value,html=m==='pe'?'<label>Normaliserad vinst per aktie, helår/TTM (SEK)<input id="eps" type="number" min="0.01" step="any" required value="'+esc(fund[c.id]?.eps||'')+'"></label><label>Rimligt P/E-tal enligt ditt antagande<input id="multiple" type="number" min="0.01" step="any" required></label>':m==='nav'?'<label>Substansvärde per aktie (SEK)<input id="estimate" type="number" min="0.01" step="any" required value="'+esc(c.report.nav||'')+'"></label>'+(c.report.nav?'<small>Förifyllt rapporterat substansvärde per 30 september 2026. Kontrollera aktuellt värde.</small>':''):'<label>Eget uppskattat värde per aktie (SEK)<input id="estimate" type="number" min="0.01" step="any" required></label>';$('calcfields').innerHTML=html;$('result').innerHTML=''}
 function attach(){
+if(tab==='Portfölj')attachPortfolio();
 if($('search'))$('search').oninput=e=>{query=e.target.value;let list=companies.filter(c=>(tab!=='Favoriter'||fav.includes(c.id))&&(c.name+' '+c.sector+' '+c.id).toLowerCase().includes(query.toLowerCase()));$('company-list').innerHTML=list.length?list.map(companyCard).join(''):'<p>Inga matchande bolag.</p>'}
 if($('newsfilter'))$('newsfilter').onchange=e=>{newsFilter=e.target.value;render()};
 if($('unreadToggle'))$('unreadToggle').onclick=()=>{unreadOnly=!unreadOnly;render()};
@@ -159,11 +162,109 @@ function subscribePush(){
 function copyPush(){if(!pushConfig)return;let value=JSON.stringify(pushConfig);if(navigator.clipboard?.writeText)navigator.clipboard.writeText(value).then(()=>{pushInfo='Kopierad. Klistra in direkt i GitHub Secrets.';let x=$('pushinfo');if(x)x.textContent=pushInfo}).catch(()=>{$('pushsecret')?.select();alert('Kopiera den markerade texten manuellt.')});else{$('pushsecret')?.select();alert('Kopiera texten manuellt.')}}
 async function resetPush(){if(!confirm('Avsluta notiser på denna enhet?'))return;try{let sub=await pushReg?.pushManager.getSubscription();if(sub)await sub.unsubscribe();pushConfig=null;pushPair=null;pushInfo='Prenumerationen har avslutats. Ta också bort den gamla GitHub-hemligheten.';render()}catch{pushInfo='Kunde inte avsluta. Försök igen.';render()}}
 
+// PRIVATE PORTFOLIO: saved only in localStorage. Never included in network requests.
+const PORT_KEY='vk72portfolio';
+let portfolio=read(PORT_KEY,[]);
+if(!Array.isArray(portfolio))portfolio=[];
+let portfolioEdit=null,portfolioMessage='';
+const stockNames={'ACAD.ST':'AcadeMedia','AZN.ST':'AstraZeneca','SAAB-B.ST':'Saab B'};
+const colors=['#b8de9e','#81b7a5','#e3c180','#8db2d9','#d6a5bd','#a9b68a','#dfa58d','#9d9bd0'];
+function stockSymbol(raw){
+ let s=String(raw||'').trim().toUpperCase().replace(/\s+/g,'-');
+ if(!s.endsWith('.ST'))s+='.ST';
+ return /^[A-Z0-9][A-Z0-9.-]{0,20}\.ST$/.test(s)?s:'';
+}
+function stockName(sym){return company(sym)?.name||stockNames[sym]||sym.replace(/\.ST$/,'')}
+function validDate(d){return /^\d{4}-\d{2}-\d{2}$/.test(d||'')&&Number.isFinite(Date.parse(d))&&new Date(d+'T00:00:00Z').toISOString().slice(0,10)===d&&d<=today()}
+function decimal(s){let x=String(s??'').trim().replace(',','.');return /^[+-]?(?:\d+(?:\.\d+)?|\.\d+)$/.test(x)?Number(x):NaN}
+function validHolding(r){
+ return r&&stockSymbol(r.symbol)===r.symbol&&typeof r.name==='string'&&r.name.trim().length>0&&r.name.length<=100&&Number.isSafeInteger(r.qty)&&r.qty>0&&r.qty<=1e9&&Number.isFinite(r.cost)&&r.cost>=0&&r.cost<=1e13&&Number.isFinite(r.price)&&r.price>0&&r.price<=1e7&&validDate(r.date);
+}
+function portfolioQuote(h){
+ let base={price:h.price,date:h.date,kind:'manual',label:'Egen kursuppgift'};
+ let q=company(h.symbol)?quote(h.symbol):manual[h.symbol];
+ if(q&&Number.isFinite(q.price)&&q.price>0&&validDate(q.date)&&q.date>h.date){
+   return {price:q.price,date:q.date,kind:q.local?'manual':'reference',label:q.local?'Egen kursuppgift':q.reference?'Källgranskad referenskurs':'Godkänd slutkurs',source:q.source};
+ }
+ return base;
+}
+function portfolioCalc(){
+ let rows=portfolio.filter(validHolding).map((h,i)=>{
+  let q=portfolioQuote(h),value=h.qty*q.price,profit=value-h.cost;
+  return {...h,q,value,profit,returnPct:h.cost>0?profit/h.cost*100:null,color:colors[i%colors.length]}
+ });
+ const value=rows.reduce((n,r)=>n+r.value,0),cost=rows.reduce((n,r)=>n+r.cost,0);
+ return {rows,value,cost,profit:value-cost,returnPct:cost>0?(value-cost)/cost*100:null,approx:rows.some(r=>r.approx),old:rows.filter(r=>ageOf(r.q.date)>5).length};
+}
+function signedMoney(n){return (n>0?'+':'')+num(n)+' kr'}
+function signedPct(n){return n===null?'–':(n>0?'+':'')+num(n)+' %'}
+function pnlClass(n){return n>0?'gain':n<0?'loss':''}
+function holdingForm(){
+ let editing=portfolioEdit&&portfolio.find(h=>h.symbol===portfolioEdit),h=editing||{};
+ const opts=[...companies.map(c=>[c.id,c.name]),...Object.entries(stockNames)].map(([id,name])=>'<option value="'+esc(id)+'">'+esc(name)+'</option>').join('');
+ return '<section id="portfolioform"><h3>'+(editing?'Redigera '+esc(h.name):'Lägg till aktie')+'</h3><form id="holdingForm"><label>Börssymbol (Stockholm)<input name="symbol" list="pstocks" autocomplete="off" placeholder="Börssymbol" required value="'+esc(h.symbol||'')+'" '+(editing?'readonly':'')+'><datalist id="pstocks">'+opts+'</datalist></label><label>Bolagsnamn (valfritt)<input name="name" maxlength="100" placeholder="Hämtas från symbolen om möjligt" value="'+esc(h.name||'')+'"></label><div class="grid"><label>Antal aktier<input name="qty" type="number" step="1" min="1" max="1000000000" required value="'+esc(h.qty||'')+'"></label><label>Totalt anskaffningsvärde (kr)<input name="cost" type="number" min="0" step="0.01" required value="'+esc(h.cost??'')+'"></label><label>Kurs per aktie (kr)<input name="price" type="number" min="0.01" step="any" required value="'+esc(h.price||'')+'"></label><label>Kursdatum<input name="date" type="date" max="'+today()+'" required value="'+esc(h.date||today())+'"></label></div><label class="pcheck"><input name="approx" type="checkbox" '+(h.approx?'checked':'')+'> Anskaffningsvärdet är uppskattat</label><p><small>Anskaffningsvärde är vad du totalt har betalat för innehavet, inte dess aktuella värde.</small></p><button class="primary">Spara på denna enhet</button>'+(editing?'<button type="button" class="ghost" data-paction="cancel">Avbryt</button>':'')+'</form></section>';
+}
+function portfolioView(){
+ const p=portfolioCalc(),rows=p.rows;
+ let summary=rows.length?'<section class="portfoliohero"><small>Totalt portföljvärde</small><div class="portfolioBig">'+num(p.value)+' kr</div><div class="row"><div><small>Sedan köp'+(p.approx?' · uppskattat':'')+'</small><b class="'+pnlClass(p.profit)+'">'+signedMoney(p.profit)+' · '+signedPct(p.returnPct)+'</b></div></div><div class="grid psummary"><div><small>Anskaffningsvärde</small><b>'+num(p.cost)+' kr</b></div><div><small>Innehav</small><b>'+rows.length+'</b></div></div><p class="ratingfoot">Daterade kurser, inte realtid. '+(p.old?p.old+' innehav har en kurs äldre än 5 dagar. ':'')+(p.approx?'Avkastning är ungefärlig där inköpsuppgifter härletts från avrundade belopp.':'')+'</p><button data-action="refresh">Läs senaste datafil</button></section>':'<section><h3>Inga innehav ännu</h3><p>Importera dina nuvarande innehav eller lägg till dem ett i taget.</p></section>';
+ let allocation=rows.length?'<section><h3>Fördelning</h3><div class="pbar" role="img" aria-label="Portföljens fördelning">'+rows.map(r=>'<span style="background:'+r.color+';width:'+r.value/p.value*100+'%"></span>').join('')+'</div><div class="palloc">'+rows.map(r=>'<div class="row"><span><span class="dot" style="background:'+r.color+'"></span>'+esc(r.name)+'</span><b>'+num(r.value/p.value*100)+' %</b></div>').join('')+'</div></section>':'';
+ let cards=rows.map(r=>{
+   let rating=company(r.symbol)?ratingFor(r.symbol):null;
+   let a=company(r.symbol)?(rating?.total?rating.buy+' köp · '+rating.hold+' behåll · '+rating.sell+' sälj i öppet urval':'Inget verifierat rekommendationsurval'):'Ingår inte i de tio bevakade bolagen';
+   return '<section class="pholding"><div class="row"><div><h3>'+esc(r.name)+'</h3><small>'+r.qty+' aktier · '+esc(r.symbol)+'</small></div><div class="pamount"><b>'+num(r.value)+' kr</b><small class="'+pnlClass(r.profit)+'">'+signedMoney(r.profit)+' ('+signedPct(r.returnPct)+')</small></div></div><div class="grid pdetails"><div><small>Aktiekurs</small><b>'+num(r.q.price)+' kr</b></div><div><small>Genomsnittlig inköpskurs'+(r.approx?' (cirka)':'')+'</small><b>'+num(r.cost/r.qty)+' kr</b></div></div><small>'+esc(r.q.date)+' · '+esc(r.q.label)+(r.q.source?' · '+link(r.q.source,'Källa'):'')+'</small><p class="ratingfoot">'+esc(a)+'</p><div class="wrap"><button class="ghost" data-pedit="'+esc(r.symbol)+'">Ändra</button><button class="ghost" data-premove="'+esc(r.symbol)+'">Ta bort</button>'+(company(r.symbol)?'<button data-company="'+esc(r.symbol)+'">Bolag och analys</button>':'')+'</div></section>'
+ }).join('');
+ const importer='<section><details '+(!rows.length?'open':'')+'><summary>Importera flera innehav</summary><form id="portfolioImport"><p>En rad per aktie: börssymbol, antal, kurs i kronor, resultat sedan köp i kronor. Separera med mellanslag. Du kan också använda semikolon mellan aktier.</p><label>Importkod<textarea name="rows" rows="5" required placeholder="SYMBOL ANTAL KURS RESULTAT" spellcheck="false" autocapitalize="off"></textarea></label><label>Datum för kurserna<input name="date" type="date" max="'+today()+'" value="'+today()+'" required></label><small>Anskaffningsvärde beräknas som kurs × antal minus resultat sedan köp. Uppskattat om resultatet är avrundat.</small><button class="primary">Importera privat</button></form></details></section>';
+ return '<h2>Min portfölj</h2><p class="portfolioPrivate">🔒 Sparas bara på den här enheten. Uppgifterna skickas inte till GitHub.</p>'+(portfolioMessage?'<p role="status" class="note">'+esc(portfolioMessage)+'</p>':'')+summary+allocation+(cards?'<h2>Mina innehav</h2>'+cards:'')+importer+holdingForm()+'<section><small>Portföljen är separat från expertbevakningens tio bolag. Manuell kurs behövs för aktier utan verifierad kurskälla. Data kan försvinna om webbplatsdata rensas. Förvara dina originaluppgifter i din depå.</small></section>';
+}
+function parsePortfolioImport(raw,date){
+ if(!validDate(date))throw Error('Kontrollera kursdatumet.');
+ const lines=String(raw).split(/[;\n]+/).map(x=>x.trim()).filter(Boolean);
+ if(!lines.length||lines.length>100)throw Error('Ange 1–100 innehav.');
+ const result=[],seen=new Set();
+ for(const line of lines){
+  let fields=line.split(/\s+/);
+  if(fields.length!==4)throw Error('Varje rad ska ha fyra uppgifter: symbol antal kurs resultat.');
+  let [code,qs,ps,gs]=fields,symbol=stockSymbol(code),qty=decimal(qs),price=decimal(ps),gain=decimal(gs);
+  let cost=Math.round((qty*price-gain)*100)/100;
+  let r={symbol,name:stockName(symbol),qty,price,cost,date,approx:true};
+  if(!Number.isFinite(gain)||!validHolding(r))throw Error('Kontrollera antal, kurs och resultat för '+code+'.');
+  if(seen.has(symbol))throw Error('Samma symbol finns två gånger: '+code+'.');
+  seen.add(symbol);result.push(r);
+ }
+ return result;
+}
+function persistPortfolio(next,message){
+ if(save(PORT_KEY,next)){portfolio=next;portfolioEdit=null;portfolioMessage=message;render();return true}return false;
+}
+function attachPortfolio(){
+ const importForm=$('portfolioImport');
+ if(importForm)importForm.onsubmit=e=>{
+  e.preventDefault();
+  try{
+   let fields=Object.fromEntries(new FormData(importForm)),next=parsePortfolioImport(fields.rows,fields.date);
+   const ids=new Set(next.map(r=>r.symbol));
+   if(portfolio.some(h=>ids.has(h.symbol))&&!confirm('Ersätt befintliga innehav med samma börssymbol?'))return;
+   persistPortfolio([...portfolio.filter(h=>!ids.has(h.symbol)),...next],next.length+' innehav importerade. Sparade enbart lokalt.');
+  }catch(err){alert(err.message)}
+ };
+ const holding=$('holdingForm');
+ if(holding)holding.onsubmit=e=>{
+  e.preventDefault();let f=Object.fromEntries(new FormData(holding)),symbol=stockSymbol(f.symbol);
+  let r={symbol,name:String(f.name||'').trim()||stockName(symbol),qty:Number(f.qty),cost:Number(f.cost),price:Number(f.price),date:f.date,approx:f.approx==='on'};
+  if(!validHolding(r))return alert('Kontrollera symbol, belopp, antal och datum.');
+  if(!portfolioEdit&&portfolio.some(h=>h.symbol===symbol)&&!confirm('Ersätt tidigare innehav med denna symbol?'))return;
+  persistPortfolio([...portfolio.filter(h=>h.symbol!==symbol),r],'Innehavet sparades lokalt.');
+ };
+}
+
 function home(){return ratingsHome()+'<details><summary>Fundamental värderingsbevakning</summary>'+signalHome()+'</details>'+pushPanel()+'<details><summary>Bolagsnyheter och övrig data</summary>'+oldHome()+'</details>'}
 function render(){if(!companies.length){$('app').innerHTML='<p>'+esc(loadError||'Läser bolag och källor…')+'</p><button data-action="reload">Försök igen</button>';return}
 $('nav').innerHTML=tabs.map(([t,i])=>'<button data-tab="'+t+'" class="'+(tab===t?'active':'')+'" '+(tab===t?'aria-current="page"':'')+'><b>'+i+'</b>'+(t==='Hem'?'Bevakning':t)+(t==='Nyheter'&&unread()?' · '+Math.min(unread(),99)+(unread()>99?'+':''):'')+'</button>').join('');
-$('app').innerHTML=(loadError?'<p class="warning">'+esc(loadError)+'</p>':'')+(active&&company(active)?companyView(company(active)):tab==='Hem'?home():tab==='Bolag'?listCo():tab==='Favoriter'?listCo(true):tab==='Nyheter'?newsView():analysisView());attach()}
+$('app').innerHTML=(loadError?'<p class="warning">'+esc(loadError)+'</p>':'')+(active&&company(active)?companyView(company(active)):tab==='Hem'?home():tab==='Portfölj'?portfolioView():tab==='Bolag'?listCo():tab==='Favoriter'?listCo(true):tab==='Nyheter'?newsView():analysisView());attach()}
 document.addEventListener('click',e=>{let b=e.target.closest('button');if(!b)return;let d=b.dataset;
+if(d.pedit){portfolioEdit=d.pedit;portfolioMessage='';render();$('portfolioform')?.scrollIntoView({behavior:'smooth'});return}
+if(d.premove){if(confirm('Ta bort detta innehav från den lokala portföljen?'))persistPortfolio(portfolio.filter(h=>h.symbol!==d.premove),'Innehavet togs bort.');return}
+if(d.paction==='cancel'){portfolioEdit=null;render();return}
 if(d.sfilter){filterSignals=d.sfilter;render();return}
 if(d.action==='pushjump'){document.getElementById('pushsetup')?.scrollIntoView({behavior:'smooth'});return}
 if(d.action==='pushprep'){preparePush();return}
@@ -190,3 +291,4 @@ if(force||(!active&&tab==='Hem'&&!pushConfig&&!pushPair))render()
 async function init(){try{[companies,analyses]=await Promise.all([getJSON('./companies.json'),getJSON('./analyses.json')]);render();await refresh();let requested=new URLSearchParams(location.search).get('bolag');if(company(requested))openCo(requested)}catch(e){loadError='Appens bolagsfiler kunde inte läsas. Kontrollera att companies.json och analyses.json ligger bredvid index.html.';render()}}
 appendSignalCss();init();setInterval(()=>{if(!document.hidden&&!active)refresh()},300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!active)refresh()});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{pushReg=r}).catch(()=>{});
 </script></body></html>
+
