@@ -58,7 +58,7 @@ def main():
     try:
         config=json.loads(raw)
         if test:
-            send(config,{"title":"Värdekompassen 7.1 – TEST","body":"Testnotis. Ingen aktie har klassats som undervärderad av detta test.","url":APP,"tag":"vk-test"})
+            send(config,{"title":"Värdekompassen 7.4 – TEST","body":"Testnotis. Ingen aktie har klassats som undervärderad av detta test.","url":APP,"tag":"vk-test"})
             print("Testmeddelande accepterat av push-tjänsten. Kontrollera iPhone.")
             return 0
         # Always recompute on the current date, never trust stale derived data.
@@ -94,3 +94,4 @@ def main():
         print("Pushkonfiguration eller leverans misslyckades. Kontrollera hemligheten och iPhones prenumeration.")
         return 1
 if __name__=="__main__": sys.exit(main())
+

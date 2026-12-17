@@ -43,6 +43,18 @@
     "SECU-B.ST": {
       "date": "2026-12-17",
       "note": "Barclays negativ syn återgiven av EFN; full analys ej tillgänglig."
+    },
+    "ACAD.ST": {
+      "date": "2026-12-17",
+      "note": "Tre aktuella analyshus hittade. Köpbedömningar från november; otillräckligt antal för stark analytikersignal."
+    },
+    "AZN.ST": {
+      "date": "2026-12-17",
+      "note": "Två verifierade SEK-riktkurser. Internationella bedömningar i GBP återges separat och används inte i medianen."
+    },
+    "SAAB-B.ST": {
+      "date": "2026-12-17",
+      "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt."
     }
   },
   "records": [
@@ -352,6 +364,188 @@
       "argument": "Pareto bedömer värderingen utifrån prognosen för 2027 som attraktiv i förhållande till det historiska snittet.",
       "risk": "Prognosen om lönsamhet, prisutveckling och jämförelsemultiplar kan slå fel.",
       "estimate": "Riktkurs 440 SEK, ej fundamentalt värde",
+      "reference": ""
+    },
+    {
+      "company": "ACAD.ST",
+      "house": "SEB",
+      "analyst": "",
+      "date": "2026-11-03",
+      "source": "Nyhetsbyrån Direkt via EFN",
+      "url": "https://efn.se/seb-kopstamplar-academedia-attraktiv",
+      "view": "undervalued",
+      "recommendation": "Köp",
+      "argument": "SEB såg en låg värdering jämfört med förväntad vinst och fritt kassaflöde samt utrymme för omvärdering vid fortsatta resultatförbättringar.",
+      "risk": "Värderingen och prognosen avser tidpunkten för analysen; politiska beslut och integration av förvärv kan förändra riskbilden.",
+      "estimate": "Riktkurs 130 SEK, inte fundamentalt värde",
+      "reference": ""
+    },
+    {
+      "company": "ACAD.ST",
+      "house": "Nordea",
+      "analyst": "",
+      "date": "2026-11-03",
+      "source": "Finwire via Börsvärlden",
+      "url": "https://www.borsvarlden.com/artiklar/seb-hojer-academedia-till-kop-nordea-skruvar-upp-riktkursen",
+      "view": "undervalued",
+      "recommendation": "Köp",
+      "argument": "Nordea ansåg att marknaden tillskrev den svenska politiska risken för stor vikt och inte tillräckligt räknade med den internationella expansionen.",
+      "risk": "Elevdemografi, personalförsörjning och förvärvsutveckling.",
+      "estimate": "Riktkurs 135 SEK",
+      "reference": ""
+    },
+    {
+      "company": "ACAD.ST",
+      "house": "DNB Carnegie",
+      "analyst": "",
+      "date": "2026-11-03",
+      "source": "Finwire via Placera",
+      "url": "https://www.placera.se/telegram/academedia-dnb-carnegie-hojer-riktkursen-for-academedia-till-142-kronor-125-upprepar-kop-20261103",
+      "view": "unclear",
+      "recommendation": "Köp",
+      "argument": "DNB Carnegie höjde riktkursen och upprepade sitt köpråd.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 142 SEK",
+      "reference": ""
+    },
+    {
+      "company": "AZN.ST",
+      "house": "SB1 Markets",
+      "analyst": "",
+      "date": "2026-11-02",
+      "source": "Finwire via Börsvärlden",
+      "url": "https://www.borsvarlden.com/finwire/FWM00FB112",
+      "view": "undervalued",
+      "recommendation": "Köp",
+      "argument": "SB1 bedömde prissättningen på prognostiserad EBITDA som attraktiv i förhållande till långsiktig tillväxt och patentrisk.",
+      "risk": "Kommande kliniska resultat kan förändra prognosen.",
+      "estimate": "Riktkurs 2 050 SEK",
+      "reference": ""
+    },
+    {
+      "company": "AZN.ST",
+      "house": "Nordea",
+      "analyst": "",
+      "date": "2026-11-02",
+      "source": "Finwire via Placera",
+      "url": "https://www.placera.se/telegram/astrazeneca-nordea-ser-attraktiv-risk-och-avkastning-i-astra-zeneca-hojer-riktkurs-20261102",
+      "view": "unclear",
+      "recommendation": "Köp",
+      "argument": "Nordea bedömde risk och avkastning positivt och uppmärksammade kommande forskningsresultat.",
+      "risk": "Kliniska studier och större förvärv.",
+      "estimate": "Riktkurs 2 050 SEK",
+      "reference": ""
+    },
+    {
+      "company": "AZN.ST",
+      "house": "HSBC",
+      "analyst": "",
+      "date": "2026-12-10",
+      "source": "Nyhetsbyrån Direkt via EFN",
+      "url": "https://efn.se/storbanken-astra-zeneca-kan-sta-infor-ett-jatteforvarv-hojer-till-kop",
+      "view": "unclear",
+      "recommendation": "Köp (Londonsaktien)",
+      "argument": "HSBC höjde rekommendationen med hänvisning till läkemedelsportföljen och potential till 2030.",
+      "risk": "Kommande studieresultat inom cancer och eventuellt större förvärv.",
+      "estimate": "Riktkurs 165 GBP; ej jämförbar direkt med SEK",
+      "reference": ""
+    },
+    {
+      "company": "AZN.ST",
+      "house": "Deutsche Bank",
+      "analyst": "",
+      "date": "2026-11-09",
+      "source": "Börskollen",
+      "url": "https://www.borskollen.se/nyheter/27/analytikerna-aktierna-vi-satter-kop-respektive-salj-pa-idag-1794229200",
+      "view": "cautious",
+      "recommendation": "Behåll (Londonsaktien)",
+      "argument": "Riktkursen höjdes men rekommendationen förblev avvaktande.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 120 GBP; ej jämförbar direkt med SEK",
+      "reference": ""
+    },
+    {
+      "company": "SAAB-B.ST",
+      "house": "Morgan Stanley",
+      "analyst": "",
+      "date": "2026-12-15",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/morgan-stanley-hojer-riktkursen-for-saab-till-820-kronor-720-upprepar-overvikt-bn-ce7850dedf8df327",
+      "view": "unclear",
+      "recommendation": "Övervikt",
+      "argument": "Riktkursen höjdes och övervikt upprepades.",
+      "risk": "Full analys ej tillgänglig; en riktkurs är inte ett uttryckligt fundamentalt värde.",
+      "estimate": "Riktkurs 820 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SAAB-B.ST",
+      "house": "Trigon Dom Maklerski",
+      "analyst": "",
+      "date": "2026-12-11",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Rekommendationen ändrades från köp till behåll.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 800 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SAAB-B.ST",
+      "house": "Deutsche Bank",
+      "analyst": "",
+      "date": "2026-12-08",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/deutsche-bank-inleder-bevakning-av-saab-med-beh-ll-a-sanker-kongsberg-p-vardering-ce7851d3d080f420",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Bevakningen inleddes med en neutral rekommendation.",
+      "risk": "Full analys ej tillgänglig.",
+      "estimate": "Riktkurs 650 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SAAB-B.ST",
+      "house": "SB1 Markets",
+      "analyst": "",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/sb1-hojer-riktkursen-for-saab-framg-ngar-redan-inprisade-ce785cdcdd8cff22",
+      "view": "cautious",
+      "recommendation": "Neutral",
+      "argument": "SB1 bedömde att marknaden redan räknade in bolagets framgångar.",
+      "risk": "Höga förväntningar kan leda till kursnedgång vid svagare leverans.",
+      "estimate": "Riktkurs 660 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SAAB-B.ST",
+      "house": "Pareto Securities",
+      "analyst": "",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/pareto-sanker-saab-till-beh-ll-hojer-riktkursen-till-700-kronor-ce785cdcd98df221",
+      "view": "cautious",
+      "recommendation": "Behåll",
+      "argument": "Riktkursen höjdes samtidigt som rekommendationen sänktes till behåll.",
+      "risk": "En högre riktkurs innebar inte en positiv rekommendation.",
+      "estimate": "Riktkurs 700 SEK",
+      "reference": ""
+    },
+    {
+      "company": "SAAB-B.ST",
+      "house": "Inderes",
+      "analyst": "",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/inderes-sanker-saab-till-minska-efter-rapport-hojer-riktkursen-till-670-kronor-ce785cdcd98af72c",
+      "view": "cautious",
+      "recommendation": "Minska",
+      "argument": "Inderes höjde riktkursen efter rapporten men sänkte rekommendationen.",
+      "risk": "Marknadens förväntningar kan vara höga.",
+      "estimate": "Riktkurs 670 SEK",
       "reference": ""
     }
   ],
@@ -861,6 +1055,215 @@
       "currency": "SEK",
       "source": "Finwire via MarketScreener",
       "url": "https://se.marketscreener.com/nyheter/dnb-carnegie-hojer-riktkursen-for-volvo-till-295-kronor-285-upprepar-salj-ce7850dedf8dfe2c"
+    },
+    {
+      "company": "ACAD.ST",
+      "instrument": "ACAD.ST",
+      "house": "SEB",
+      "date": "2026-11-03",
+      "source": "Daterad nyhetsrapport",
+      "url": "https://efn.se/seb-kopstamplar-academedia-attraktiv",
+      "recommendation": "buy",
+      "target": 130,
+      "currency": "SEK"
+    },
+    {
+      "company": "ACAD.ST",
+      "instrument": "ACAD.ST",
+      "house": "Nordea",
+      "date": "2026-11-03",
+      "source": "Daterad nyhetsrapport",
+      "url": "https://www.borsvarlden.com/artiklar/seb-hojer-academedia-till-kop-nordea-skruvar-upp-riktkursen",
+      "recommendation": "buy",
+      "target": 135,
+      "currency": "SEK"
+    },
+    {
+      "company": "ACAD.ST",
+      "instrument": "ACAD.ST",
+      "house": "DNB Carnegie",
+      "date": "2026-11-03",
+      "source": "Daterad nyhetsrapport",
+      "url": "https://www.placera.se/telegram/academedia-dnb-carnegie-hojer-riktkursen-for-academedia-till-142-kronor-125-upprepar-kop-20261103",
+      "recommendation": "buy",
+      "target": 142,
+      "currency": "SEK"
+    },
+    {
+      "company": "AZN.ST",
+      "instrument": "AZN.ST",
+      "house": "SB1 Markets",
+      "date": "2026-11-02",
+      "source": "Finwire via Börsvärlden",
+      "url": "https://www.borsvarlden.com/finwire/FWM00FB112",
+      "recommendation": "buy",
+      "target": 2050,
+      "currency": "SEK"
+    },
+    {
+      "company": "AZN.ST",
+      "instrument": "AZN.ST",
+      "house": "Nordea",
+      "date": "2026-11-02",
+      "source": "Finwire via Placera",
+      "url": "https://www.placera.se/telegram/astrazeneca-nordea-ser-attraktiv-risk-och-avkastning-i-astra-zeneca-hojer-riktkurs-20261102",
+      "recommendation": "buy",
+      "target": 2050,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Morgan Stanley",
+      "date": "2026-12-15",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/morgan-stanley-hojer-riktkursen-for-saab-till-820-kronor-720-upprepar-overvikt-bn-ce7850dedf8df327",
+      "recommendation": "buy",
+      "target": 820,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Trigon Dom Maklerski",
+      "date": "2026-12-11",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "hold",
+      "target": 800,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "William O’Neil",
+      "date": "2026-12-10",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "buy",
+      "target": null,
+      "currency": null
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Deutsche Bank",
+      "date": "2026-12-08",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/deutsche-bank-inleder-bevakning-av-saab-med-beh-ll-a-sanker-kongsberg-p-vardering-ce7851d3d080f420",
+      "recommendation": "hold",
+      "target": 650,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Kepler Cheuvreux",
+      "date": "2026-11-23",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "hold",
+      "target": 615,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "JP Morgan",
+      "date": "2026-11-02",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "hold",
+      "target": 690,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "UBS",
+      "date": "2026-10-29",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "buy",
+      "target": 790,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Bank of America",
+      "date": "2026-10-27",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "buy",
+      "target": 725,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "SEB",
+      "date": "2026-10-27",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "hold",
+      "target": 650,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Danske Bank",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "hold",
+      "target": 680,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "SB1 Markets",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/sb1-hojer-riktkursen-for-saab-framg-ngar-redan-inprisade-ce785cdcdd8cff22",
+      "recommendation": "hold",
+      "target": 660,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Pareto Securities",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/pareto-sanker-saab-till-beh-ll-hojer-riktkursen-till-700-kronor-ce785cdcd98df221",
+      "recommendation": "hold",
+      "target": 700,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Inderes",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/nyheter/inderes-sanker-saab-till-minska-efter-rapport-hojer-riktkursen-till-670-kronor-ce785cdcd98af72c",
+      "recommendation": "sell",
+      "target": 670,
+      "currency": "SEK"
+    },
+    {
+      "company": "SAAB-B.ST",
+      "instrument": "SAAB-B.ST",
+      "house": "Barclays",
+      "date": "2026-10-26",
+      "source": "Finwire via MarketScreener",
+      "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
+      "recommendation": "buy",
+      "target": 760,
+      "currency": "SEK"
     }
   ],
   "prices": {
@@ -1032,6 +1435,21 @@
       "date": "2026-12-17",
       "ready": false,
       "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer."
+    },
+    "ACAD.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Tre aktuella analyshus hittade. Köpbedömningar från november; otillräckligt antal för stark analytikersignal."
+    },
+    "AZN.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Två verifierade SEK-riktkurser. Internationella bedömningar i GBP återges separat och används inte i medianen."
+    },
+    "SAAB-B.ST": {
+      "date": "2026-12-17",
+      "ready": false,
+      "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt."
     }
   }
 }

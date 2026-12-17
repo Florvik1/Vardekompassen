@@ -29,7 +29,7 @@ def secure_url(s):
 def get(url, headers=None):
     if not secure_url(url):
         raise ValueError("HTTPS required")
-    req = urllib.request.Request(url, headers={"User-Agent":"Vardekompassen/6.0 (public RSS reader)", **(headers or {})})
+    req = urllib.request.Request(url, headers={"User-Agent":"Vardekompassen/7.4 (public RSS reader)", **(headers or {})})
     with urllib.request.urlopen(req, timeout=30) as resp:
         if not secure_url(resp.geturl()):
             raise ValueError("Insecure redirect")
@@ -58,6 +58,8 @@ def read_rss(blob, company):
     return result
 
 def fetch_company(c):
+    if not c.get('feed'):
+        return c['id'], [], 'Pressrum via länk; ingen verifierad RSS ännu'
     try:
         items = read_rss(get(c["feed"], {"Accept":"application/rss+xml, application/xml, text/xml"}), c["id"])
         if not items:
@@ -123,3 +125,4 @@ def main():
     print(status, "\nNyheter:",len(kept),"· källor:",sum(v.startswith("OK") for v in news_status.values()),"/",len(companies))
 if __name__=="__main__":
     main()
+
