@@ -1,4 +1,4 @@
-const CACHE='vk-v74';
+const CACHE='vk-v75';
 const FILES=['./index.html','./manifest.json','./icon.png','./icon512.png','./companies.json','./analyses.json','./market.json','./signals.json'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(FILES)).then(()=>self.skipWaiting()))});
 self.addEventListener('activate',e=>{e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('vk-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()))});
