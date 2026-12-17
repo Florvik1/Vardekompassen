@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#122820"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Värdekompassen 7.2</title>
+<html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#122820"><meta name="apple-mobile-web-app-capable" content="yes"><link rel="manifest" href="manifest.json"><link rel="apple-touch-icon" href="icon.png"><title>Värdekompassen 7.3</title>
 <style>
 :root{color-scheme:dark;--bg:#122820;--panel:#1b382c;--line:#345344;--text:#f0f4ed;--muted:#b9c9bd;--accent:#c5e5a5;--warn:#edd4a1}
 *{box-sizing:border-box}body{margin:0 auto;max-width:780px;padding:calc(18px + env(safe-area-inset-top)) 16px calc(88px + env(safe-area-inset-bottom));background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,sans-serif}
@@ -7,7 +7,7 @@ header{display:flex;align-items:center;gap:12px;margin-bottom:18px}header img{wi
 /* Local portfolio */
 .portfoliohero{background:linear-gradient(145deg,#244837,#1a362b);border:1px solid #5b7c61;padding:18px}.portfolioBig{font-size:clamp(28px,8vw,42px);font-weight:760;letter-spacing:-1.4px;margin:6px 0 12px}.psummary,.pdetails{margin:12px 0}.psummary small,.pdetails small{display:block}.psummary b,.pdetails b{display:block;font-size:16px}.portfolioPrivate{font-size:13px}.pbar{display:flex;height:17px;border-radius:20px;overflow:hidden;background:#3a5146;margin:13px 0}.palloc .row{padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}.palloc .row:last-child{border:0}.pholding h3{margin:0}.pamount{text-align:right;white-space:nowrap}.pamount b{font-size:20px;display:block}.pamount small{font-size:12px}.pcheck{display:flex;align-items:center;gap:8px}.pcheck input{width:auto;margin:0;accent-color:var(--accent)}#portfolioform .grid label{min-width:0}#portfolioform .grid input{width:100%;min-width:0}.nav button{font-size:10px;overflow-wrap:normal;white-space:nowrap}.nav button b{font-size:19px}@media(max-width:350px){.nav button{font-size:9px}.pholding .pamount b{font-size:17px}.pamount small{font-size:11px}}
 </style></head>
-<body><header><img src="icon.png" alt=""><div><h1>Värdekompassen</h1><small>7.2 · Bevakning & portfölj</small></div></header>
+<body><header><img src="icon.png" alt=""><div><h1>Värdekompassen</h1><small>7.3 · Bevakning & portfölj</small></div></header>
 <main id="app"><p>Läser bolag och källor…</p></main><nav class="nav" id="nav" aria-label="Huvudmeny"></nav>
 <script>
 'use strict';
@@ -182,7 +182,13 @@ function validHolding(r){
 }
 function portfolioQuote(h){
  let base={price:h.price,date:h.date,kind:'manual',label:'Egen kursuppgift'};
- let q=company(h.symbol)?quote(h.symbol):manual[h.symbol];
+ let q=company(h.symbol)?quote(h.symbol):null;
+ if(!company(h.symbol)){
+   let ref=signalData?.portfolio_prices?.[h.symbol];
+   if(ref&&ref.instrument===h.symbol&&ref.currency==='SEK'&&ref.kind==='close'&&Number.isFinite(ref.price)&&ref.price>0&&validDate(ref.date)&&safe(ref.url)){q={...ref,source:ref.url,reference:true}}
+   let m=manual[h.symbol];
+   if(m&&Number.isFinite(m.price)&&m.price>0&&validDate(m.date)&&(!q||m.date>=q.date))q={...m,local:true};
+ }
  if(q&&Number.isFinite(q.price)&&q.price>0&&validDate(q.date)&&q.date>h.date){
    return {price:q.price,date:q.date,kind:q.local?'manual':'reference',label:q.local?'Egen kursuppgift':q.reference?'Källgranskad referenskurs':'Godkänd slutkurs',source:q.source};
  }
@@ -210,11 +216,11 @@ function portfolioView(){
  let allocation=rows.length?'<section><h3>Fördelning</h3><div class="pbar" role="img" aria-label="Portföljens fördelning">'+rows.map(r=>'<span style="background:'+r.color+';width:'+r.value/p.value*100+'%"></span>').join('')+'</div><div class="palloc">'+rows.map(r=>'<div class="row"><span><span class="dot" style="background:'+r.color+'"></span>'+esc(r.name)+'</span><b>'+num(r.value/p.value*100)+' %</b></div>').join('')+'</div></section>':'';
  let cards=rows.map(r=>{
    let rating=company(r.symbol)?ratingFor(r.symbol):null;
-   let a=company(r.symbol)?(rating?.total?rating.buy+' köp · '+rating.hold+' behåll · '+rating.sell+' sälj i öppet urval':'Inget verifierat rekommendationsurval'):'Ingår inte i de tio bevakade bolagen';
+   let a=company(r.symbol)?(rating?.total?rating.buy+' köp · '+rating.hold+' behåll · '+rating.sell+' sälj i öppet urval':'Inget verifierat rekommendationsurval'):(Object.hasOwn(stockNames,r.symbol)?'Automatisk kursgranskning · utanför expertnotiserna':'Ingår inte i de tio bevakade bolagen');
    return '<section class="pholding"><div class="row"><div><h3>'+esc(r.name)+'</h3><small>'+r.qty+' aktier · '+esc(r.symbol)+'</small></div><div class="pamount"><b>'+num(r.value)+' kr</b><small class="'+pnlClass(r.profit)+'">'+signedMoney(r.profit)+' ('+signedPct(r.returnPct)+')</small></div></div><div class="grid pdetails"><div><small>Aktiekurs</small><b>'+num(r.q.price)+' kr</b></div><div><small>Genomsnittlig inköpskurs'+(r.approx?' (cirka)':'')+'</small><b>'+num(r.cost/r.qty)+' kr</b></div></div><small>'+esc(r.q.date)+' · '+esc(r.q.label)+(r.q.source?' · '+link(r.q.source,'Källa'):'')+'</small><p class="ratingfoot">'+esc(a)+'</p><div class="wrap"><button class="ghost" data-pedit="'+esc(r.symbol)+'">Ändra</button><button class="ghost" data-premove="'+esc(r.symbol)+'">Ta bort</button>'+(company(r.symbol)?'<button data-company="'+esc(r.symbol)+'">Bolag och analys</button>':'')+'</div></section>'
  }).join('');
  const importer='<section><details '+(!rows.length?'open':'')+'><summary>Importera flera innehav</summary><form id="portfolioImport"><p>En rad per aktie: börssymbol, antal, kurs i kronor, resultat sedan köp i kronor. Separera med mellanslag. Du kan också använda semikolon mellan aktier.</p><label>Importkod<textarea name="rows" rows="5" required placeholder="SYMBOL ANTAL KURS RESULTAT" spellcheck="false" autocapitalize="off"></textarea></label><label>Datum för kurserna<input name="date" type="date" max="'+today()+'" value="'+today()+'" required></label><small>Anskaffningsvärde beräknas som kurs × antal minus resultat sedan köp. Uppskattat om resultatet är avrundat.</small><button class="primary">Importera privat</button></form></details></section>';
- return '<h2>Min portfölj</h2><p class="portfolioPrivate">🔒 Sparas bara på den här enheten. Uppgifterna skickas inte till GitHub.</p>'+(portfolioMessage?'<p role="status" class="note">'+esc(portfolioMessage)+'</p>':'')+summary+allocation+(cards?'<h2>Mina innehav</h2>'+cards:'')+importer+holdingForm()+'<section><small>Portföljen är separat från expertbevakningens tio bolag. Manuell kurs behövs för aktier utan verifierad kurskälla. Data kan försvinna om webbplatsdata rensas. Förvara dina originaluppgifter i din depå.</small></section>';
+ return '<h2>Min portfölj</h2><p class="portfolioPrivate">🔒 Sparas bara på den här enheten. Uppgifterna skickas inte till GitHub.</p>'+(portfolioMessage?'<p role="status" class="note">'+esc(portfolioMessage)+'</p>':'')+summary+allocation+(cards?'<h2>Mina innehav</h2>'+cards:'')+importer+holdingForm()+'<section><small>Portföljen är separat från expertbevakningens tio bolag. De tio bevakade bolagen samt AcadeMedia, AstraZeneca och Saab B omfattas av kvällens kursgranskning. Manuell kurs behövs om aktuell källuppgift saknas. Data kan försvinna om webbplatsdata rensas. Förvara dina originaluppgifter i din depå.</small></section>';
 }
 function parsePortfolioImport(raw,date){
  if(!validDate(date))throw Error('Kontrollera kursdatumet.');
@@ -291,4 +297,5 @@ if(force||(!active&&tab==='Hem'&&!pushConfig&&!pushPair))render()
 async function init(){try{[companies,analyses]=await Promise.all([getJSON('./companies.json'),getJSON('./analyses.json')]);render();await refresh();let requested=new URLSearchParams(location.search).get('bolag');if(company(requested))openCo(requested)}catch(e){loadError='Appens bolagsfiler kunde inte läsas. Kontrollera att companies.json och analyses.json ligger bredvid index.html.';render()}}
 appendSignalCss();init();setInterval(()=>{if(!document.hidden&&!active)refresh()},300000);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!active)refresh()});if('serviceWorker'in navigator)navigator.serviceWorker.register('./sw.js').then(()=>navigator.serviceWorker.ready).then(r=>{pushReg=r}).catch(()=>{});
 </script></body></html>
+
 

@@ -6,7 +6,7 @@ from datetime import datetime, date, timezone
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 import json, re, unicodedata
-from ratings import ratings_for
+from ratings import ratings_for, price_for
 
 ROOT = Path(__file__).resolve().parents[1]
 ALIASES = {
@@ -72,7 +72,9 @@ def compute(data,companies,today=None,market=None):
         qualified=fresh and pos>=3 and pos*3>=len(rs)*2
         status='signal' if qualified else 'stale' if not fresh else 'partial' if pos else 'none'
         result[sym]={'status':status,'positive':pos,'cautious':cautious,'unclear':len(rs)-pos-cautious,'total':len(rs),'checked_at':c.get('date') if d else None,'note':str(c.get('note','Inget kontrollerat underlag.')),'records':rs,'rating':ratings_for(data,sym,today,fresh,house_key,market)}
-    return {'schema':1,'computed_at':today.isoformat(),'reviewed_at':checked.isoformat(),'source':str(data.get('source','Öppet granskat underlag')),'scope':'Offentligt urval, inte full marknadskonsensus.','rules':{'max_age_days':60,'max_review_age_days':7,'min_positive':3,'min_fraction':'2/3'},'companies':result}
+    # These three symbols are price-only; never enter analysis or push candidates.
+    extra_prices={sym: q for sym in ('ACAD.ST','AZN.ST','SAAB-B.ST') if (q:=price_for(data,sym,today,market)) is not None}
+    return {'schema':1,'portfolio_prices':extra_prices,'computed_at':today.isoformat(),'reviewed_at':checked.isoformat(),'source':str(data.get('source','Öppet granskat underlag')),'scope':'Offentligt urval, inte full marknadskonsensus.','rules':{'max_age_days':60,'max_review_age_days':7,'min_positive':3,'min_fraction':'2/3'},'companies':result}
 
 def main():
     data=json.loads((ROOT/'consensus.json').read_text(encoding='utf-8'))
@@ -86,3 +88,4 @@ def main():
         print(f"{k}: {s['positive']}/{s['total']} uttryckliga värderingsargument · {s['status']}")
 
 if __name__=='__main__': main()
+

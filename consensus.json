@@ -866,12 +866,12 @@
   "prices": {
     "INVE-B.ST": {
       "instrument": "INVE-B.ST",
-      "price": 405.45,
-      "date": "2026-12-16",
+      "price": 411.35,
+      "date": "2026-12-17",
       "currency": "SEK",
       "kind": "close",
-      "url": "https://markets.ptc.ft.markitdigital.com/data/equities/tearsheet/summary?s=INVE+B%3ASTO",
-      "source": "Financial Times, daterad kursreferens"
+      "url": "https://www.marketscreener.com/quote/stock/INVESTOR-AB-6491105/",
+      "source": "MarketScreener, daterad kursreferens"
     },
     "VOLV-B.ST": {
       "instrument": "VOLV-B.ST",
@@ -953,6 +953,33 @@
       "kind": "close",
       "url": "https://lt.morningstar.com/1c6qh1t6k9/stockreport/default.aspx?ClientFund=0&CurrencyId=GBP&Id=0P0000A6H0&SecurityToken=0P0000A6H0%5D3%5D0%5DE0EXG%24XSTO&tab=2&vw=sp",
       "source": "Morningstar, daterad kursreferens"
+    },
+    "ACAD.ST": {
+      "instrument": "ACAD.ST",
+      "price": 141.2,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://www.marketscreener.com/quote/stock/ACADEMEDIA-AB-30049783/quotes/",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "AZN.ST": {
+      "instrument": "AZN.ST",
+      "price": 1846.0,
+      "date": "2026-12-17",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.marketscreener.com/kurs/aktie/ASTRAZENECA-PLC-4000930/kurser/9065830",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "SAAB-B.ST": {
+      "instrument": "SAAB-B.ST",
+      "price": 704.5,
+      "date": "2026-12-17",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://www.marketscreener.com/quote/stock/SAAB-AB-6491624/",
+      "source": "MarketScreener, daterad kursreferens"
     }
   },
   "rating_checks": {

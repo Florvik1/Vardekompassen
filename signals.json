@@ -1,5 +1,34 @@
 {
   "schema": 1,
+  "portfolio_prices": {
+    "ACAD.ST": {
+      "instrument": "ACAD.ST",
+      "price": 141.2,
+      "date": "2026-12-16",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://www.marketscreener.com/quote/stock/ACADEMEDIA-AB-30049783/quotes/",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "AZN.ST": {
+      "instrument": "AZN.ST",
+      "price": 1846.0,
+      "date": "2026-12-17",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://se.marketscreener.com/kurs/aktie/ASTRAZENECA-PLC-4000930/kurser/9065830",
+      "source": "MarketScreener, daterad kursreferens"
+    },
+    "SAAB-B.ST": {
+      "instrument": "SAAB-B.ST",
+      "price": 704.5,
+      "date": "2026-12-17",
+      "currency": "SEK",
+      "kind": "close",
+      "url": "https://www.marketscreener.com/quote/stock/SAAB-AB-6491624/",
+      "source": "MarketScreener, daterad kursreferens"
+    }
+  },
   "computed_at": "2026-12-17",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
@@ -115,17 +144,17 @@
         "target_count": 5,
         "price": {
           "instrument": "INVE-B.ST",
-          "price": 405.45,
-          "date": "2026-12-16",
+          "price": 411.35,
+          "date": "2026-12-17",
           "currency": "SEK",
           "kind": "close",
-          "url": "https://markets.ptc.ft.markitdigital.com/data/equities/tearsheet/summary?s=INVE+B%3ASTO",
-          "source": "Financial Times, daterad kursreferens"
+          "url": "https://www.marketscreener.com/quote/stock/INVESTOR-AB-6491105/",
+          "source": "MarketScreener, daterad kursreferens"
         },
         "price_fresh": true,
         "reviewed": true,
         "note": "Senaste fem daterade rekommendationerna i den öppna källan; inkluderar fyra avvaktande. Inte full marknadskonsensus.",
-        "upside": 7.041558761869537,
+        "upside": 5.506259876017983,
         "records": [
           {
             "company": "INVE-B.ST",
