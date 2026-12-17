@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-17T21:30:10.363093+00:00",
+  "checked_at": "2026-12-17T21:35:58.214058+00:00",
   "quotes": {},
   "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
   "news": [
@@ -1610,6 +1610,9 @@
     "ESSITY-B.ST": "OK · 24 pressmeddelanden",
     "SHB-A.ST": "OK · 24 pressmeddelanden",
     "BALD-B.ST": "OK · 24 pressmeddelanden",
-    "SECU-B.ST": "OK · 24 pressmeddelanden"
+    "SECU-B.ST": "OK · 24 pressmeddelanden",
+    "ACAD.ST": "Pressrum via länk; ingen verifierad RSS ännu",
+    "AZN.ST": "Pressrum via länk; ingen verifierad RSS ännu",
+    "SAAB-B.ST": "Pressrum via länk; ingen verifierad RSS ännu"
   }
 }
