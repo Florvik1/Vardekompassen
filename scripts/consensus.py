@@ -6,7 +6,7 @@ from datetime import datetime, date, timezone, timedelta
 from zoneinfo import ZoneInfo
 from urllib.parse import urlsplit
 import json, re, unicodedata
-from ratings import ratings_for, price_for, positive
+from ratings import ratings_for, price_for, positive, with_horizon
 
 ROOT = Path(__file__).resolve().parents[1]
 ALIASES = {
@@ -88,7 +88,7 @@ def compute(data,companies,today=None,market=None):
         if not isinstance(c,dict): c={}
         d=parse_date(c.get('date'))
         fresh=bool(d and 0<=(today-d).days<=7 and not c.get("blocked",False) and 0<=(today-checked).days<=7)
-        rs=sorted((r for (s,k),r in latest.items() if s==sym and 0<=(today-parse_date(r['date'])).days<=60),key=lambda r:(r['date'],r['house']),reverse=True)
+        rs=sorted((with_horizon(r) for (s,k),r in latest.items() if s==sym and 0<=(today-parse_date(r['date'])).days<=60),key=lambda r:(r['date'],r['house']),reverse=True)
         pos=sum(r['view']=='undervalued' for r in rs); cautious=sum(r['view']=='cautious' for r in rs)
         qualified=fresh and pos>=3 and pos*3>=len(rs)*2
         status='signal' if qualified else 'stale' if not fresh else 'partial' if pos else 'none'
