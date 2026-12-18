@@ -18,6 +18,28 @@ def positive(x): return type(x) in (float,int) and math.isfinite(x) and x>0
 def age(x,today):
     d=day(x)
     return (today-d).days if d else 99999
+def verified_horizon(record):
+    """An explicit target horizon from a cited source, not a presumed default."""
+    h=record.get('target_horizon')
+    if not isinstance(h,dict) or h.get('verified') is not True: return None
+    if not valid_url(h.get('url')) or not isinstance(h.get('source'),str) or not h['source'].strip() or len(h['source'])>160: return None
+    result={'verified':True,'kind':h.get('kind'),'url':h['url'],'source':h['source'].strip()}
+    if h.get('kind')=='months' and type(h.get('months')) is int and 1<=h['months']<=120:
+        result['months']=h['months']
+    elif h.get('kind')=='end_date' and day(h.get('end_date')) and day(record.get('date')) and day(h['end_date'])>=day(record['date']):
+        result['end_date']=h['end_date']
+    elif h.get('kind')=='other' and isinstance(h.get('text'),str) and 0<len(h['text'].strip())<=120:
+        result['text']=h['text'].strip()
+    else: return None
+    return result
+
+def with_horizon(record):
+    result=dict(record)
+    result.pop('target_horizon',None)
+    h=verified_horizon(record)
+    if h: result['target_horizon']=h
+    return result
+
 def price_for(data,sym,today,market=None):
     p=data.get('prices',{}).get(sym)
     # Approved market data can supersede a manually researched public reference.
@@ -39,7 +61,7 @@ def ratings_for(data,sym,today,fresh,house_key,market=None):
         k=house_key(r['house'])
         p=latest.get(k)
         if p is None or (r['date'],{'buy':0,'hold':1,'sell':2}[r['recommendation']])>(p['date'],{'buy':0,'hold':1,'sell':2}[p['recommendation']]): latest[k]=r
-    rs=sorted(latest.values(),key=lambda r:(r['date'],r['house']),reverse=True)
+    rs=sorted((with_horizon(r) for r in latest.values()),key=lambda r:(r['date'],r['house']),reverse=True)
     total=len(rs); counts={k:sum(r['recommendation']==k for r in rs) for k in ('buy','hold','sell')}
     targets=[r['target'] for r in rs if r.get('currency')=='SEK' and positive(r.get('target'))]
     med=median(targets) if targets else None
