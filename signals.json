@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-18",
+  "computed_at": "2026-12-19",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -43,9 +43,9 @@
     "INVE-B.ST": {
       "status": "none",
       "positive": 0,
-      "cautious": 4,
-      "unclear": 2,
-      "total": 6,
+      "cautious": 2,
+      "unclear": 1,
+      "total": 3,
       "checked_at": "2026-12-17",
       "note": "Öppet urval: EFN och Börskollen. Flera avvaktande rekommendationer.",
       "records": [
@@ -90,58 +90,16 @@
           "risk": "Fullständig analys saknas.",
           "estimate": "Riktkurs 443 SEK",
           "reference": ""
-        },
-        {
-          "company": "INVE-B.ST",
-          "house": "Pareto Securities",
-          "analyst": "",
-          "date": "2026-10-19",
-          "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
-          "source": "Börskollen",
-          "view": "cautious",
-          "recommendation": "Behåll",
-          "argument": "Behåll enligt daterad sammanställning; ingen full värderingsmotivering.",
-          "risk": "Fullständig analys saknas.",
-          "estimate": "Riktkurs 425 SEK",
-          "reference": ""
-        },
-        {
-          "company": "INVE-B.ST",
-          "house": "Handelsbanken",
-          "analyst": "",
-          "date": "2026-10-19",
-          "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
-          "source": "Börskollen",
-          "view": "cautious",
-          "recommendation": "Behåll",
-          "argument": "Behåll enligt daterad sammanställning; ingen full värderingsmotivering.",
-          "risk": "Fullständig analys saknas.",
-          "estimate": "Riktkurs 430 SEK",
-          "reference": ""
-        },
-        {
-          "company": "INVE-B.ST",
-          "house": "DNB Carnegie",
-          "analyst": "",
-          "date": "2026-10-19",
-          "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
-          "source": "Börskollen",
-          "view": "unclear",
-          "recommendation": "Köp",
-          "argument": "Positiv rekommendation, men artikeln återger inte argument för fundamentalt värde.",
-          "risk": "Riktkurs ensam bevisar inte undervärdering.",
-          "estimate": "Riktkurs 465 SEK",
-          "reference": ""
         }
       ],
       "rating": {
-        "status": "none",
-        "total": 5,
-        "buy": 1,
-        "hold": 4,
+        "status": "insufficient",
+        "total": 2,
+        "buy": 0,
+        "hold": 2,
         "sell": 0,
-        "median": 434,
-        "target_count": 5,
+        "median": 438.5,
+        "target_count": 2,
         "price": {
           "instrument": "INVE-B.ST",
           "price": 411.35,
@@ -154,7 +112,7 @@
         "price_fresh": true,
         "reviewed": true,
         "note": "Senaste fem daterade rekommendationerna i den öppna källan; inkluderar fyra avvaktande. Inte full marknadskonsensus.",
-        "upside": 5.506259876017983,
+        "upside": 6.600218791783141,
         "records": [
           {
             "company": "INVE-B.ST",
@@ -174,39 +132,6 @@
             "house": "Kepler Cheuvreux",
             "recommendation": "hold",
             "target": 443,
-            "currency": "SEK",
-            "source": "Börskollen, 14 december",
-            "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
-          },
-          {
-            "company": "INVE-B.ST",
-            "instrument": "INVE-B.ST",
-            "date": "2026-10-19",
-            "house": "Pareto Securities",
-            "recommendation": "hold",
-            "target": 425,
-            "currency": "SEK",
-            "source": "Börskollen, 14 december",
-            "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
-          },
-          {
-            "company": "INVE-B.ST",
-            "instrument": "INVE-B.ST",
-            "date": "2026-10-19",
-            "house": "Handelsbanken",
-            "recommendation": "hold",
-            "target": 430,
-            "currency": "SEK",
-            "source": "Börskollen, 14 december",
-            "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
-          },
-          {
-            "company": "INVE-B.ST",
-            "instrument": "INVE-B.ST",
-            "date": "2026-10-19",
-            "house": "DNB Carnegie",
-            "recommendation": "buy",
-            "target": 465,
             "currency": "SEK",
             "source": "Börskollen, 14 december",
             "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
