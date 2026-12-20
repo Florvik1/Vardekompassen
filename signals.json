@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-19",
+  "computed_at": "2026-12-20",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -563,7 +563,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 10,
         "buy": 4,
         "hold": 3,
@@ -579,7 +579,7 @@
           "url": "https://efn.se/barclays-sanker-flera-verkstadsjattar",
           "source": "EFN, kursreferens i artikel"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 6.443104747550876,
