@@ -1,8 +1,15 @@
 {
-  "checked_at": "2026-12-21T07:33:18.424554+00:00",
+  "checked_at": "2026-12-21T11:54:14.569807+00:00",
   "quotes": {},
   "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
   "news": [
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 51, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-51--2026,c4439466",
+      "date": "2026-12-21T08:33:18+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
     {
       "company": "ABB.ST",
       "title": "Forskning om att omvandla koldioxid belönas med stort ABB-stipendium",
