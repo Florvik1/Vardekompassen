@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-20",
+  "computed_at": "2026-12-21",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -43,9 +43,9 @@
     "INVE-B.ST": {
       "status": "none",
       "positive": 0,
-      "cautious": 2,
+      "cautious": 1,
       "unclear": 1,
-      "total": 3,
+      "total": 2,
       "checked_at": "2026-12-17",
       "note": "Öppet urval: EFN och Börskollen. Flera avvaktande rekommendationer.",
       "records": [
@@ -76,30 +76,16 @@
           "risk": "Rabatten är enligt artikeln liten i historiskt perspektiv; flera analyshus är avvaktande.",
           "estimate": "",
           "reference": "B-aktien 406,40 SEK vid stängning 11 december enligt artikeln."
-        },
-        {
-          "company": "INVE-B.ST",
-          "house": "Kepler Cheuvreux",
-          "analyst": "",
-          "date": "2026-10-21",
-          "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen",
-          "source": "Börskollen",
-          "view": "cautious",
-          "recommendation": "Behåll",
-          "argument": "Behåll enligt daterad sammanställning; ingen full värderingsmotivering.",
-          "risk": "Fullständig analys saknas.",
-          "estimate": "Riktkurs 443 SEK",
-          "reference": ""
         }
       ],
       "rating": {
         "status": "insufficient",
-        "total": 2,
+        "total": 1,
         "buy": 0,
-        "hold": 2,
+        "hold": 1,
         "sell": 0,
-        "median": 438.5,
-        "target_count": 2,
+        "median": 434,
+        "target_count": 1,
         "price": {
           "instrument": "INVE-B.ST",
           "price": 411.35,
@@ -112,7 +98,7 @@
         "price_fresh": true,
         "reviewed": true,
         "note": "Senaste fem daterade rekommendationerna i den öppna källan; inkluderar fyra avvaktande. Inte full marknadskonsensus.",
-        "upside": 6.600218791783141,
+        "upside": 5.506259876017983,
         "records": [
           {
             "company": "INVE-B.ST",
@@ -121,17 +107,6 @@
             "house": "SEB",
             "recommendation": "hold",
             "target": 434,
-            "currency": "SEK",
-            "source": "Börskollen, 14 december",
-            "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
-          },
-          {
-            "company": "INVE-B.ST",
-            "instrument": "INVE-B.ST",
-            "date": "2026-10-21",
-            "house": "Kepler Cheuvreux",
-            "recommendation": "hold",
-            "target": 443,
             "currency": "SEK",
             "source": "Börskollen, 14 december",
             "url": "https://www.borskollen.se/nyheter/27/finanstidningen-ser-koplage-i-investor-aktien-handlas-till-rabatt-igen"
@@ -564,12 +539,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 10,
+        "total": 9,
         "buy": 4,
-        "hold": 3,
+        "hold": 2,
         "sell": 3,
-        "median": 282.5,
-        "target_count": 10,
+        "median": 290,
+        "target_count": 9,
         "price": {
           "instrument": "SKF-B.ST",
           "price": 265.4,
@@ -582,7 +557,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
-        "upside": 6.443104747550876,
+        "upside": 9.269027882441616,
         "records": [
           {
             "company": "SKF-B.ST",
@@ -679,17 +654,6 @@
             "house": "Goldman Sachs",
             "recommendation": "sell",
             "target": 236,
-            "currency": "SEK",
-            "source": "Börskollen, riktkurser",
-            "url": "https://www.borskollen.se/aktie/skf/riktkurs"
-          },
-          {
-            "company": "SKF-B.ST",
-            "instrument": "SKF-B.ST",
-            "date": "2026-10-21",
-            "house": "ABG Sundal Collier",
-            "recommendation": "hold",
-            "target": 275,
             "currency": "SEK",
             "source": "Börskollen, riktkurser",
             "url": "https://www.borskollen.se/aktie/skf/riktkurs"
