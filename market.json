@@ -1,8 +1,15 @@
 {
-  "checked_at": "2026-12-21T19:52:01.422444+00:00",
+  "checked_at": "2026-12-22T07:16:29.060505+00:00",
   "quotes": {},
   "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
   "news": [
+    {
+      "company": "SKF-B.ST",
+      "title": "SKF strengthens its lubrication business through acquisition in India",
+      "url": "https://news.cision.com/skf/r/skf-strengthens-its-lubrication-business-through-acquisition-in-india,c4439896",
+      "date": "2026-12-22T06:30:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
     {
       "company": "ESSITY-B.ST",
       "title": "Buyback of Class B shares in Essity during week 51, 2026",
@@ -1614,10 +1621,10 @@
     "ASSA-B.ST": "OK · 24 pressmeddelanden",
     "ABB.ST": "OK · 24 pressmeddelanden",
     "SKF-B.ST": "OK · 24 pressmeddelanden",
-    "ESSITY-B.ST": "RSS-hämtning misslyckades (HTTPError)",
+    "ESSITY-B.ST": "OK · 24 pressmeddelanden",
     "SHB-A.ST": "OK · 24 pressmeddelanden",
     "BALD-B.ST": "OK · 24 pressmeddelanden",
-    "SECU-B.ST": "RSS-hämtning misslyckades (HTTPError)",
+    "SECU-B.ST": "OK · 24 pressmeddelanden",
     "ACAD.ST": "Pressrum via länk; ingen verifierad RSS ännu",
     "AZN.ST": "Pressrum via länk; ingen verifierad RSS ännu",
     "SAAB-B.ST": "Pressrum via länk; ingen verifierad RSS ännu"

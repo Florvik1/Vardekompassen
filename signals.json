@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-21",
+  "computed_at": "2026-12-22",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -140,7 +140,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 6,
         "buy": 2,
         "hold": 3,
@@ -156,7 +156,7 @@
           "url": "https://se.marketscreener.com/kurs/aktie/AB-VOLVO-6492152/kurser/",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 5.406221685291435,
@@ -256,7 +256,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 0,
         "buy": 0,
         "hold": 0,
@@ -272,7 +272,7 @@
           "url": "https://markets.ptc.ft.markitdigital.com/data/equities/tearsheet/summary?s=ATCO+B%3ASTO",
           "source": "Financial Times, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": null,
@@ -347,7 +347,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 6,
         "buy": 2,
         "hold": 4,
@@ -363,7 +363,7 @@
           "url": "https://se.marketscreener.com/nyheter/assa-abloy-ett-attraktivt-defensivt-val-enligt-pareto-hojer-riktkurs-ce7850dcd188fe22",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 9.911550468262242,
@@ -463,7 +463,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 1,
         "buy": 1,
         "hold": 0,
@@ -479,7 +479,7 @@
           "url": "https://finance.yahoo.com/quote/ABB.ST/history/",
           "source": "Yahoo Finance, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 24.907703667240956,
@@ -701,7 +701,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 2,
         "buy": 2,
         "hold": 0,
@@ -717,7 +717,7 @@
           "url": "https://se.investing.com/equities/essity-ab-b-historical-data",
           "source": "Investing.com, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 11.698499317871768,
@@ -787,7 +787,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 5,
         "buy": 0,
         "hold": 2,
@@ -803,7 +803,7 @@
           "url": "https://se.marketscreener.com/kurs/aktie/SVENSKA-HANDELSBANKEN-AB-22252916/?iSubCodezb=31285367",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": -0.26420079260238705,
@@ -906,7 +906,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 4,
         "buy": 2,
         "hold": 2,
@@ -922,7 +922,7 @@
           "url": "https://se.investing.com/equities/fastighets-ab-balder-historical-data",
           "source": "Investing.com, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 0.03479471120391153,
@@ -1000,7 +1000,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 7,
         "buy": 4,
         "hold": 1,
@@ -1016,7 +1016,7 @@
           "url": "https://lt.morningstar.com/1c6qh1t6k9/stockreport/default.aspx?ClientFund=0&CurrencyId=GBP&Id=0P0000A6H0&SecurityToken=0P0000A6H0%5D3%5D0%5DE0EXG%24XSTO&tab=2&vw=sp",
           "source": "Morningstar, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
         "upside": 9.673444239063445,
@@ -1155,7 +1155,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 3,
         "buy": 3,
         "hold": 0,
@@ -1171,7 +1171,7 @@
           "url": "https://www.marketscreener.com/quote/stock/ACADEMEDIA-AB-30049783/quotes/",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Tre aktuella analyshus hittade. Köpbedömningar från november; otillräckligt antal för stark analytikersignal.",
         "upside": -4.390934844192628,
