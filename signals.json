@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-22",
+  "computed_at": "2026-12-23",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -79,7 +79,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 1,
         "buy": 0,
         "hold": 1,
@@ -95,7 +95,7 @@
           "url": "https://www.marketscreener.com/quote/stock/INVESTOR-AB-6491105/",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": true,
         "note": "Senaste fem daterade rekommendationerna i den öppna källan; inkluderar fyra avvaktande. Inte full marknadskonsensus.",
         "upside": 5.506259876017983,
@@ -907,12 +907,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 4,
-        "buy": 2,
-        "hold": 2,
+        "total": 2,
+        "buy": 1,
+        "hold": 1,
         "sell": 0,
-        "median": 57.5,
-        "target_count": 4,
+        "median": 58.5,
+        "target_count": 2,
         "price": {
           "instrument": "BALD-B.ST",
           "price": 57.48,
@@ -925,7 +925,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
-        "upside": 0.03479471120391153,
+        "upside": 1.7745302713987554,
         "records": [
           {
             "company": "BALD-B.ST",
@@ -948,28 +948,6 @@
             "currency": "SEK",
             "source": "Nyhetsbyrån Finwire via Placera",
             "url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261026"
-          },
-          {
-            "company": "BALD-B.ST",
-            "instrument": "BALD-B.ST",
-            "date": "2026-10-23",
-            "house": "SEB",
-            "recommendation": "buy",
-            "target": 63,
-            "currency": "SEK",
-            "source": "Börskollen, riktkurser",
-            "url": "https://www.borskollen.se/aktie/balder/riktkurs"
-          },
-          {
-            "company": "BALD-B.ST",
-            "instrument": "BALD-B.ST",
-            "date": "2026-10-23",
-            "house": "DNB Carnegie",
-            "recommendation": "hold",
-            "target": 52,
-            "currency": "SEK",
-            "source": "Börskollen, riktkurser",
-            "url": "https://www.borskollen.se/aktie/balder/riktkurs"
           }
         ]
       },
@@ -1001,12 +979,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 7,
-        "buy": 4,
+        "total": 6,
+        "buy": 3,
         "hold": 1,
         "sell": 2,
-        "median": 178,
-        "target_count": 7,
+        "median": 176.5,
+        "target_count": 6,
         "price": {
           "instrument": "SECU-B.ST",
           "price": 162.3,
@@ -1019,7 +997,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
-        "upside": 9.673444239063445,
+        "upside": 8.749229821318538,
         "records": [
           {
             "company": "SECU-B.ST",
@@ -1083,17 +1061,6 @@
             "house": "SEB",
             "recommendation": "buy",
             "target": 180,
-            "currency": "SEK",
-            "source": "Börskollen, riktkurser",
-            "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
-          },
-          {
-            "company": "SECU-B.ST",
-            "instrument": "SECU-B.ST",
-            "date": "2026-10-23",
-            "house": "DNB Carnegie",
-            "recommendation": "buy",
-            "target": 190,
             "currency": "SEK",
             "source": "Börskollen, riktkurser",
             "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
@@ -1280,7 +1247,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 2,
         "buy": 2,
         "hold": 0,
@@ -1296,7 +1263,7 @@
           "url": "https://se.marketscreener.com/kurs/aktie/ASTRAZENECA-PLC-4000930/kurser/9065830",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Två verifierade SEK-riktkurser. Internationella bedömningar i GBP återges separat och används inte i medianen.",
         "upside": 11.050920910075845,
@@ -1422,7 +1389,7 @@
         }
       ],
       "rating": {
-        "status": "insufficient",
+        "status": "stale",
         "total": 14,
         "buy": 5,
         "hold": 8,
@@ -1438,7 +1405,7 @@
           "url": "https://www.marketscreener.com/quote/stock/SAAB-AB-6491624/",
           "source": "MarketScreener, daterad kursreferens"
         },
-        "price_fresh": true,
+        "price_fresh": false,
         "reviewed": false,
         "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt.",
         "upside": -2.058197303051812,
