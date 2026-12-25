@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-24",
+  "computed_at": "2026-12-25",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -41,7 +41,7 @@
   },
   "companies": {
     "INVE-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 1,
       "unclear": 1,
@@ -96,7 +96,7 @@
           "source": "MarketScreener, daterad kursreferens"
         },
         "price_fresh": false,
-        "reviewed": true,
+        "reviewed": false,
         "note": "Senaste fem daterade rekommendationerna i den öppna källan; inkluderar fyra avvaktande. Inte full marknadskonsensus.",
         "upside": 5.506259876017983,
         "records": [
@@ -116,7 +116,7 @@
       "closing_highs": {}
     },
     "VOLV-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 1,
       "unclear": 0,
@@ -232,7 +232,7 @@
       "closing_highs": {}
     },
     "ATCO-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 1,
       "unclear": 0,
@@ -281,7 +281,7 @@
       "closing_highs": {}
     },
     "ASSA-B.ST": {
-      "status": "partial",
+      "status": "stale",
       "positive": 1,
       "cautious": 3,
       "unclear": 0,
@@ -439,7 +439,7 @@
       "closing_highs": {}
     },
     "ABB.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 1,
       "unclear": 0,
@@ -500,7 +500,7 @@
       "closing_highs": {}
     },
     "SKF-B.ST": {
-      "status": "partial",
+      "status": "stale",
       "positive": 1,
       "cautious": 1,
       "unclear": 0,
@@ -663,7 +663,7 @@
       "closing_highs": {}
     },
     "ESSITY-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 0,
       "unclear": 2,
@@ -749,7 +749,7 @@
       "closing_highs": {}
     },
     "SHB-A.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 2,
       "unclear": 0,
@@ -868,7 +868,7 @@
       "closing_highs": {}
     },
     "BALD-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 1,
       "unclear": 1,
@@ -954,7 +954,7 @@
       "closing_highs": {}
     },
     "SECU-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 1,
       "unclear": 0,
@@ -1070,7 +1070,7 @@
       "closing_highs": {}
     },
     "ACAD.ST": {
-      "status": "partial",
+      "status": "stale",
       "positive": 2,
       "cautious": 0,
       "unclear": 1,
@@ -1181,7 +1181,7 @@
       "closing_highs": {}
     },
     "AZN.ST": {
-      "status": "partial",
+      "status": "stale",
       "positive": 1,
       "cautious": 1,
       "unclear": 2,
@@ -1295,7 +1295,7 @@
       "closing_highs": {}
     },
     "SAAB-B.ST": {
-      "status": "none",
+      "status": "stale",
       "positive": 0,
       "cautious": 5,
       "unclear": 1,
