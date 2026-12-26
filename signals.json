@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-25",
+  "computed_at": "2026-12-26",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -870,49 +870,20 @@
     "BALD-B.ST": {
       "status": "stale",
       "positive": 0,
-      "cautious": 1,
-      "unclear": 1,
-      "total": 2,
+      "cautious": 0,
+      "unclear": 0,
+      "total": 0,
       "checked_at": "2026-12-17",
       "note": "Riktkurslistor finns men en hög riktkurs räcker inte för att belägga undervärdering.",
-      "records": [
-        {
-          "company": "BALD-B.ST",
-          "house": "SB1 Markets",
-          "analyst": "",
-          "date": "2026-10-26",
-          "url": "https://www.borskollen.se/aktie/balder/riktkurs",
-          "source": "Börskollen, riktkurslista",
-          "view": "unclear",
-          "recommendation": "Köp",
-          "argument": "Positiv rekommendation utan offentlig fundamental värderingsmotivering i listan.",
-          "risk": "En riktkurs ger inte i sig ett argument för undervärdering.",
-          "estimate": "Riktkurs 65 SEK",
-          "reference": ""
-        },
-        {
-          "company": "BALD-B.ST",
-          "house": "Pareto Securities",
-          "analyst": "",
-          "date": "2026-10-26",
-          "url": "https://www.borskollen.se/aktie/balder/riktkurs",
-          "source": "Börskollen, riktkurslista",
-          "view": "cautious",
-          "recommendation": "Behåll",
-          "argument": "Neutral rekommendation.",
-          "risk": "Full analys ej tillgänglig.",
-          "estimate": "Riktkurs 52 SEK",
-          "reference": ""
-        }
-      ],
+      "records": [],
       "rating": {
         "status": "stale",
-        "total": 2,
-        "buy": 1,
-        "hold": 1,
+        "total": 0,
+        "buy": 0,
+        "hold": 0,
         "sell": 0,
-        "median": 58.5,
-        "target_count": 2,
+        "median": null,
+        "target_count": 0,
         "price": {
           "instrument": "BALD-B.ST",
           "price": 57.48,
@@ -925,31 +896,8 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
-        "upside": 1.7745302713987554,
-        "records": [
-          {
-            "company": "BALD-B.ST",
-            "instrument": "BALD-B.ST",
-            "date": "2026-10-26",
-            "house": "SB1 Markets",
-            "recommendation": "buy",
-            "target": 65,
-            "currency": "SEK",
-            "source": "Nyhetsbyrån Finwire via Placera",
-            "url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261026"
-          },
-          {
-            "company": "BALD-B.ST",
-            "instrument": "BALD-B.ST",
-            "date": "2026-10-26",
-            "house": "Pareto Securities",
-            "recommendation": "hold",
-            "target": 52,
-            "currency": "SEK",
-            "source": "Nyhetsbyrån Finwire via Placera",
-            "url": "https://www.placera.se/telegram/dagens-aktierekommendationer-i-oversikt-20261026"
-          }
-        ]
+        "upside": null,
+        "records": []
       },
       "closing_highs": {}
     },
@@ -979,12 +927,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 6,
-        "buy": 3,
+        "total": 5,
+        "buy": 2,
         "hold": 1,
         "sell": 2,
-        "median": 176.5,
-        "target_count": 6,
+        "median": 175,
+        "target_count": 5,
         "price": {
           "instrument": "SECU-B.ST",
           "price": 162.3,
@@ -997,7 +945,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
-        "upside": 8.749229821318538,
+        "upside": 7.825015403573632,
         "records": [
           {
             "company": "SECU-B.ST",
@@ -1053,17 +1001,6 @@
             "currency": "SEK",
             "source": "EFN",
             "url": "https://efn.se/dagens-rekar-ny-bevakning-med-saljstampel-for-securitas"
-          },
-          {
-            "company": "SECU-B.ST",
-            "instrument": "SECU-B.ST",
-            "date": "2026-10-26",
-            "house": "SEB",
-            "recommendation": "buy",
-            "target": 180,
-            "currency": "SEK",
-            "source": "Börskollen, riktkurser",
-            "url": "https://www.borskollen.se/aktie/securitas/riktkurs"
           }
         ]
       },
@@ -1297,9 +1234,9 @@
     "SAAB-B.ST": {
       "status": "stale",
       "positive": 0,
-      "cautious": 5,
+      "cautious": 2,
       "unclear": 1,
-      "total": 6,
+      "total": 3,
       "checked_at": "2026-12-17",
       "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt.",
       "records": [
@@ -1344,58 +1281,16 @@
           "risk": "Full analys ej tillgänglig.",
           "estimate": "Riktkurs 650 SEK",
           "reference": ""
-        },
-        {
-          "company": "SAAB-B.ST",
-          "house": "SB1 Markets",
-          "analyst": "",
-          "date": "2026-10-26",
-          "source": "Finwire via MarketScreener",
-          "url": "https://se.marketscreener.com/nyheter/sb1-hojer-riktkursen-for-saab-framg-ngar-redan-inprisade-ce785cdcdd8cff22",
-          "view": "cautious",
-          "recommendation": "Neutral",
-          "argument": "SB1 bedömde att marknaden redan räknade in bolagets framgångar.",
-          "risk": "Höga förväntningar kan leda till kursnedgång vid svagare leverans.",
-          "estimate": "Riktkurs 660 SEK",
-          "reference": ""
-        },
-        {
-          "company": "SAAB-B.ST",
-          "house": "Pareto Securities",
-          "analyst": "",
-          "date": "2026-10-26",
-          "source": "Finwire via MarketScreener",
-          "url": "https://se.marketscreener.com/nyheter/pareto-sanker-saab-till-beh-ll-hojer-riktkursen-till-700-kronor-ce785cdcd98df221",
-          "view": "cautious",
-          "recommendation": "Behåll",
-          "argument": "Riktkursen höjdes samtidigt som rekommendationen sänktes till behåll.",
-          "risk": "En högre riktkurs innebar inte en positiv rekommendation.",
-          "estimate": "Riktkurs 700 SEK",
-          "reference": ""
-        },
-        {
-          "company": "SAAB-B.ST",
-          "house": "Inderes",
-          "analyst": "",
-          "date": "2026-10-26",
-          "source": "Finwire via MarketScreener",
-          "url": "https://se.marketscreener.com/nyheter/inderes-sanker-saab-till-minska-efter-rapport-hojer-riktkursen-till-670-kronor-ce785cdcd98af72c",
-          "view": "cautious",
-          "recommendation": "Minska",
-          "argument": "Inderes höjde riktkursen efter rapporten men sänkte rekommendationen.",
-          "risk": "Marknadens förväntningar kan vara höga.",
-          "estimate": "Riktkurs 670 SEK",
-          "reference": ""
         }
       ],
       "rating": {
         "status": "stale",
-        "total": 14,
-        "buy": 5,
-        "hold": 8,
-        "sell": 1,
-        "median": 690,
-        "target_count": 13,
+        "total": 9,
+        "buy": 4,
+        "hold": 5,
+        "sell": 0,
+        "median": 707.5,
+        "target_count": 8,
         "price": {
           "instrument": "SAAB-B.ST",
           "price": 704.5,
@@ -1408,7 +1303,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt.",
-        "upside": -2.058197303051812,
+        "upside": 0.42583392476933657,
         "records": [
           {
             "company": "SAAB-B.ST",
@@ -1507,61 +1402,6 @@
             "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
             "recommendation": "buy",
             "target": 725,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "SB1 Markets",
-            "date": "2026-10-26",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/nyheter/sb1-hojer-riktkursen-for-saab-framg-ngar-redan-inprisade-ce785cdcdd8cff22",
-            "recommendation": "hold",
-            "target": 660,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "Pareto Securities",
-            "date": "2026-10-26",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/nyheter/pareto-sanker-saab-till-beh-ll-hojer-riktkursen-till-700-kronor-ce785cdcd98df221",
-            "recommendation": "hold",
-            "target": 700,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "Inderes",
-            "date": "2026-10-26",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/nyheter/inderes-sanker-saab-till-minska-efter-rapport-hojer-riktkursen-till-670-kronor-ce785cdcd98af72c",
-            "recommendation": "sell",
-            "target": 670,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "Danske Bank",
-            "date": "2026-10-26",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
-            "recommendation": "hold",
-            "target": 680,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "Barclays",
-            "date": "2026-10-26",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
-            "recommendation": "buy",
-            "target": 760,
             "currency": "SEK"
           }
         ]
