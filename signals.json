@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-26",
+  "computed_at": "2026-12-27",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -1285,12 +1285,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 9,
-        "buy": 4,
-        "hold": 5,
+        "total": 7,
+        "buy": 3,
+        "hold": 4,
         "sell": 0,
-        "median": 707.5,
-        "target_count": 8,
+        "median": 740.0,
+        "target_count": 6,
         "price": {
           "instrument": "SAAB-B.ST",
           "price": 704.5,
@@ -1303,7 +1303,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt.",
-        "upside": 0.42583392476933657,
+        "upside": 5.03903477643719,
         "records": [
           {
             "company": "SAAB-B.ST",
@@ -1380,28 +1380,6 @@
             "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
             "recommendation": "buy",
             "target": 790,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "SEB",
-            "date": "2026-10-27",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
-            "recommendation": "hold",
-            "target": 650,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "Bank of America",
-            "date": "2026-10-27",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
-            "recommendation": "buy",
-            "target": 725,
             "currency": "SEK"
           }
         ]
