@@ -1,8 +1,15 @@
 {
-  "checked_at": "2026-12-28T07:37:58.613724+00:00",
+  "checked_at": "2026-12-28T11:55:42.388444+00:00",
   "quotes": {},
   "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
   "news": [
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Buyback of Class B shares in Essity during week 52, 2026",
+      "url": "https://news.cision.com/essity/r/buyback-of-class-b-shares-in-essity-during-week-52--2026,c4441266",
+      "date": "2026-12-28T08:51:10+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
     {
       "company": "BALD-B.ST",
       "title": "Balder och Peab avslutar joint venture-samarbetet avseende Fastighets AB Centur",
