@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-28",
+  "computed_at": "2026-12-29",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -1285,12 +1285,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 7,
-        "buy": 3,
+        "total": 6,
+        "buy": 2,
         "hold": 4,
         "sell": 0,
-        "median": 740.0,
-        "target_count": 6,
+        "median": 690,
+        "target_count": 5,
         "price": {
           "instrument": "SAAB-B.ST",
           "price": 704.5,
@@ -1303,7 +1303,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Flera aktuella köp- och behållbedömningar, inklusive negativa. EFN 14 december återger en bredare avvaktande analytikerbild; starturvalet är inte fullständigt.",
-        "upside": 5.03903477643719,
+        "upside": -2.058197303051812,
         "records": [
           {
             "company": "SAAB-B.ST",
@@ -1369,17 +1369,6 @@
             "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
             "recommendation": "hold",
             "target": 690,
-            "currency": "SEK"
-          },
-          {
-            "company": "SAAB-B.ST",
-            "instrument": "SAAB-B.ST",
-            "house": "UBS",
-            "date": "2026-10-29",
-            "source": "Finwire via MarketScreener",
-            "url": "https://se.marketscreener.com/kurs/aktie/SAAB-AB-6491624/konsensus/",
-            "recommendation": "buy",
-            "target": 790,
             "currency": "SEK"
           }
         ]
