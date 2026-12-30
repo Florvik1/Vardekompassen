@@ -1,8 +1,29 @@
 {
-  "checked_at": "2026-12-29T19:57:12.887518+00:00",
+  "checked_at": "2026-12-30T07:17:09.964649+00:00",
   "quotes": {},
   "status": "Ingen godkänd automatisk slutkurskälla konfigurerad. Externa kurslänkar och egen registrering fungerar.",
   "news": [
+    {
+      "company": "ESSITY-B.ST",
+      "title": "Conversion of shares",
+      "url": "https://news.cision.com/essity/r/conversion-of-shares,c4439535",
+      "date": "2026-12-30T07:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY reports one-off costs of MSEK 500 in Global Technologies division",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-reports-one-off-costs-of-msek-500-in-global-technologies-division,c4441784",
+      "date": "2026-12-29T21:01:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
+    {
+      "company": "ASSA-B.ST",
+      "title": "ASSA ABLOY’s sale of PKI business unit to Vista Equity Partners completed",
+      "url": "https://news.cision.com/assa-abloy/r/assa-abloy-s-sale-of-pki-business-unit-to-vista-equity-partners-completed,c4441782",
+      "date": "2026-12-29T21:00:00+00:00",
+      "source": "Bolagets pressmeddelande"
+    },
     {
       "company": "ESSITY-B.ST",
       "title": "Buyback of Class B shares in Essity during week 52, 2026",

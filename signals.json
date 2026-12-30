@@ -29,7 +29,7 @@
       "source": "MarketScreener, daterad kursreferens"
     }
   },
-  "computed_at": "2026-12-29",
+  "computed_at": "2026-12-30",
   "reviewed_at": "2026-12-17",
   "source": "Startgranskning av öppna professionella analyser och medier",
   "scope": "Offentligt urval, inte full marknadskonsensus.",
@@ -539,12 +539,12 @@
       ],
       "rating": {
         "status": "stale",
-        "total": 9,
+        "total": 8,
         "buy": 4,
         "hold": 2,
-        "sell": 3,
-        "median": 290,
-        "target_count": 9,
+        "sell": 2,
+        "median": 295.0,
+        "target_count": 8,
         "price": {
           "instrument": "SKF-B.ST",
           "price": 265.4,
@@ -557,7 +557,7 @@
         "price_fresh": false,
         "reviewed": false,
         "note": "Starturval – ännu inte en oberoende fullständig genomsökning av tillgängliga rekommendationer.",
-        "upside": 9.269027882441616,
+        "upside": 11.152976639035428,
         "records": [
           {
             "company": "SKF-B.ST",
@@ -643,17 +643,6 @@
             "house": "JP Morgan",
             "recommendation": "hold",
             "target": 300,
-            "currency": "SEK",
-            "source": "Börskollen, riktkurser",
-            "url": "https://www.borskollen.se/aktie/skf/riktkurs"
-          },
-          {
-            "company": "SKF-B.ST",
-            "instrument": "SKF-B.ST",
-            "date": "2026-10-30",
-            "house": "Goldman Sachs",
-            "recommendation": "sell",
-            "target": 236,
             "currency": "SEK",
             "source": "Börskollen, riktkurser",
             "url": "https://www.borskollen.se/aktie/skf/riktkurs"
